@@ -1,0 +1,37 @@
+.stage dialog .archive-card .portrait {
+  height: 12cqw;
+  background: radial-gradient(ellipse at 50% 30%, #69444a55, transparent 80%), #1b1115b3;
+  border: 1px solid #c4a06b40;
+}
+.stage dialog .portrait::before, .stage dialog .portrait::after { content: none; }
+.stage dialog .portrait img {
+  display: block; width: 100%; height: 100%;
+  object-fit: contain; object-position: center bottom;
+  padding: .4cqw .2cqw 0;
+  filter: saturate(.88) contrast(1.03);
+}
+@media(max-aspect-ratio:1/1) {
+  .stage dialog .archive-card .portrait { height: 26cqw; }
+  .stage dialog .portrait img { padding: 1cqw .5cqw 0; }
+}
+
+/* Tight face portraits avoid the cutout's straight shoulder edges. */
+.stage dialog .archive-card { border: 0; background: transparent; box-shadow: none; }
+.stage dialog .archive-card .portrait { border: 0; }
+.stage dialog .portrait img { object-fit: cover; object-position: center; padding: 0; }
+.stage dialog .archive-card p { font-size: clamp(11px,.9cqw,18px); margin: .55cqw 0 .35cqw; }
+.stage dialog .archive-card small { font-size: clamp(8px,.56cqw,12px); opacity: .75; }
+
+/* Full photographic plates, printed in three muted inks; no alpha cutouts. */
+.stage dialog .archive-card .portrait {
+  width: 9.2cqw; height: 14.7cqw; margin: 0 auto .75cqw;
+  background: none;
+  clip-path: polygon(2% 1%,26% 0,49% 1%,75% 0,98% 1%,100% 24%,99% 52%,100% 77%,98% 99%,73% 100%,48% 99%,25% 100%,1% 98%,0 72%,1% 47%,0 22%);
+}
+.stage dialog .portrait img { object-fit: cover; object-position: center top; padding: 0; filter: none; }
+.stage dialog .archive-card:nth-child(1) { transform: rotate(-2.5deg); }
+.stage dialog .archive-card:nth-child(2) { transform: rotate(1deg); }
+.stage dialog .archive-card:nth-child(3) { transform: rotate(-1.5deg); }
+@media(max-aspect-ratio:1/1) {
+  .stage dialog .archive-card .portrait { width: 18cqw; height: 29cqw; margin-bottom: 2cqw; }
+}

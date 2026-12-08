@@ -1,0 +1,68 @@
+/* Quiet monitor shell. Fabric dialogue remains the visual centerpiece. */
+.stage #simulation-monitor{--signal-ink:#acb9a1;--monitor-accent:#acb9a1;--monitor-line:#34473c;--monitor-timestamp:#e0e5d9;background:#0c1410;box-shadow:none;color:#e2e4d8;font-family:"PingFang SC","Helvetica Neue",sans-serif}
+#simulation-monitor::before,#simulation-monitor::after,#simulation-monitor .sim-footer,#simulation-monitor .sim-corners,#simulation-monitor .sim-signal,#simulation-monitor .sim-subject,#simulation-monitor .sim-back-hint{display:none!important}
+#simulation-monitor .sim-topbar{border:0;background:none;box-shadow:none}
+#simulation-monitor .sim-heading{position:static;transform:none;display:block;margin-left:4.6cqw;text-align:left}
+#simulation-monitor .sim-heading span{display:none}
+#simulation-monitor .sim-heading strong{display:block;width:auto;height:auto;background:none;filter:none;font:500 clamp(20px,1.65cqw,32px)/1.3 "Songti SC",serif!important;letter-spacing:.12em;color:#e5e5d6;text-shadow:none}
+#simulation-monitor .sim-clock{margin-left:auto;color:#8c9a8e;font:500 clamp(13px,.9cqw,18px) monospace;letter-spacing:.08em}
+#simulation-monitor>.sim-back-icon{border:1px solid #46564a;border-radius:50%;background:#15231b;color:#e2e4d5;box-shadow:none;opacity:1}
+#simulation-monitor>.sim-back-icon svg{width:45%;height:45%;transform:none;filter:none}
+#simulation-monitor .sim-feed{border:1px solid #405246;border-radius:3px;box-shadow:0 12px 35px #0004;background:#030805}
+#simulation-monitor .sim-feed::before,#simulation-monitor .sim-feed::after{display:none}
+#simulation-monitor .sim-feed video{filter:none}
+#simulation-monitor .sim-feed-hud{top:1cqw;right:1cqw;left:auto;background:#07100bb3;padding:.35cqw .55cqw;color:#a9b6a4;text-shadow:none;border-radius:2px;font-size:clamp(11px,.75cqw,15px)}
+#simulation-monitor .sim-feed-hud i{color:#c3cbb9}
+#simulation-monitor .sim-feed-hud i b{background:#9eb797;box-shadow:none}
+#simulation-monitor .sim-watermark{left:3%;top:4%;gap:.3cqw;text-shadow:none;mix-blend-mode:normal;filter:none;color:#e4e8dc}
+#simulation-monitor .sim-watermark strong{font-size:clamp(15px,1.05cqw,21px);font-weight:500;letter-spacing:.06em;text-shadow:0 1px 3px #000}
+#simulation-monitor .sim-watermark span{font-size:clamp(10px,.65cqw,13px);color:#b4c0af}
+#simulation-monitor .sim-watermark small{display:none}
+#simulation-monitor .sim-characters{background:#111e17;border:0;border-radius:3px;box-shadow:none;scrollbar-color:#53634e #111e17}
+#simulation-monitor .sim-aside-head{border:0;padding-bottom:.65cqw}
+#simulation-monitor .sim-aside-head span,#simulation-monitor .sim-evidence-archive h3{font:500 clamp(19px,1.35cqw,27px) "Songti SC",serif;color:#e0e2d3;letter-spacing:.06em}
+#simulation-monitor .sim-aside-head small{display:none}
+#simulation-monitor .sim-characters>p{font:400 clamp(13px,.83cqw,17px)/1.65 "PingFang SC",sans-serif;color:#91a08f;margin:.4cqw 0 1cqw;text-shadow:none}
+#simulation-monitor .sim-investigation-progress-label{color:#aab7a3;font-size:clamp(13px,.85cqw,17px)}
+#simulation-monitor .sim-investigation-progress{border:0;background:#2c3d31;height:3px;margin:.6cqw 0 1cqw}
+#simulation-monitor .sim-investigation-progress i{background:#a9b995!important}
+#simulation-monitor .character-switch{background:transparent;border:0;border-bottom:1px solid #2c3c30;border-radius:2px;box-shadow:none;padding:.85cqw .75cqw;margin:0 0 .4cqw;min-height:5.2cqw;color:#ddd}
+#simulation-monitor .character-switch:hover{background:#1f3024;border-color:#40533e}
+#simulation-monitor .character-switch.active{background:#293b2b;border:0;box-shadow:inset 3px 0 #afbf99}
+#simulation-monitor .character-switch.active::after,#simulation-monitor .character-switch small,#simulation-monitor .character-switch i{display:none}
+#simulation-monitor .character-switch strong{font:500 clamp(19px,1.35cqw,27px) "Songti SC",serif;color:#e6e7d9;letter-spacing:.06em}
+#simulation-monitor .character-switch em{font:400 clamp(12px,.8cqw,16px) "PingFang SC",sans-serif;color:#a0b095}
+#simulation-monitor .character-switch img{border:1px solid #67745e;border-radius:2px;filter:saturate(.65)}
+#simulation-monitor .sim-timeline{}
+#simulation-monitor .timeline-label{font-size:clamp(14px,.95cqw,19px);color:#cbd3c1}
+#simulation-monitor .timeline-label>span:first-child{font-family:"PingFang SC",sans-serif;font-weight:400;letter-spacing:0}
+#simulation-monitor .timeline-track{background:#263a2b;border:0;height:5px;border-radius:3px}
+#simulation-monitor #sim-progress{background:#9baf89;box-shadow:none}
+#simulation-monitor #sim-playhead{background:#e5e7d6;box-shadow:none}
+#simulation-monitor .timeline-ticks{color:#71836f;font-size:clamp(11px,.7cqw,14px)}
+#simulation-monitor .sim-controls{}
+#simulation-monitor .sim-controls button,#simulation-monitor .sim-region-toolbar button{background:#233728;border:1px solid #617454;color:#e7e9db;box-shadow:none;border-radius:3px}
+#simulation-monitor .sim-controls button:hover{background:#354e35;color:#fff}
+#simulation-monitor .sim-state{color:#91a188}
+#simulation-monitor .sim-evidence-archive{border-color:#324631}
+#simulation-monitor .sim-evidence-archive button{background:#18291d;border-color:#40583a;color:#dce3ce}
+#simulation-monitor .sim-investigation-overlay,#simulation-monitor .sim-region-select,#simulation-monitor .sim-finale-panel,#simulation-monitor .sim-evidence-sheet{background:#101e16f5;border:1px solid #6e7f5d;box-shadow:0 18px 50px #0008;color:#e5e5d4}
+#simulation-monitor #sim-investigation-title,#simulation-monitor .sim-region-title,#simulation-monitor .sim-evidence-sheet h2,#simulation-monitor .sim-finale h2{color:#dbe2c9}
+#simulation-monitor #sim-investigation-prompt,#simulation-monitor #sim-region-status{color:#c1cbb5}
+#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-evidence-download,#simulation-monitor .sim-finale-enter,#simulation-monitor #sim-region-search:not(:disabled){background:#536645;border-color:#82976b;color:#f0f0df;box-shadow:none}
+#simulation-monitor .sim-investigation-toast{background:#243b2a;color:#e0e9d1;border-color:#789064}
+#simulation-monitor .sim-evidence-images figure,#simulation-monitor .sim-evidence-capture{background:#101d15;border-color:#3f5639}
+#simulation-monitor #sim-evidence-gallery>p{color:#a9b79b}
+#simulation-monitor button:focus-visible{outline-color:#d7dfbf}
+#simulation-monitor .sim-click-hint{color:#dce3cf}
+.stage:has(#simulation-monitor:not([hidden])) #preview-nav{display:none}
+
+/* Restore the supplied console plate and its original hardware-aligned layout. */
+#simulation-monitor .sim-console-base{display:block!important;filter:saturate(.22) brightness(.82)}
+#simulation-monitor .sim-heading{position:absolute;left:50%;transform:translateX(-50%);margin-left:0;display:block;text-align:center}
+#simulation-monitor .sim-topbar{background:#08120b8c;border:0}
+#simulation-monitor>.sim-back-icon{background:#15231b55;opacity:.9}
+#simulation-monitor .sim-back-hint{display:block!important;color:#dbe1cf;background:#15231bc9;border-color:#63705c;animation:none}
+
+#simulation-monitor .sim-back-hint{display:none!important}
+@media(max-width:1100px){#simulation-monitor .sim-characters>p{display:none}#simulation-monitor .character-switch{padding:.55cqw .65cqw;min-height:4.6cqw}#simulation-monitor .character-switch strong{font-size:clamp(15px,1.35cqw,27px)}#simulation-monitor .sim-aside-head span{font-size:clamp(17px,1.35cqw,27px)}}

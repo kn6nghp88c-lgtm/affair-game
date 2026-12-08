@@ -1,0 +1,28 @@
+#family-archive[hidden]{display:none}
+#family-archive{position:fixed;inset:0;z-index:290;background:#210910;visibility:hidden;opacity:0;pointer-events:none;outline:none;transition:opacity .75s cubic-bezier(.22,1,.36,1),visibility 0s .75s;isolation:isolate}
+#family-archive.is-visible{visibility:visible;opacity:1;pointer-events:auto;transition:opacity .75s cubic-bezier(.22,1,.36,1),visibility 0s}
+#family-archive iframe{display:block;width:100%;height:100%;border:0;background:#210910}
+#family-archive .family-archive-next,#family-archive .family-archive-sound{position:absolute;z-index:2;cursor:pointer;touch-action:manipulation;font-family:'Songti SC',serif;color:#ead6a5;border:1px solid #b5915877;background:linear-gradient(120deg,#492228e8,#271018f5);box-shadow:inset 0 0 16px #ddaa6d08,0 3px 16px #10020944;transition:background .3s,border-color .3s,box-shadow .3s,transform .3s}
+#family-archive .family-archive-next{right:max(6.1vw,calc((100vw - 100svh * 16 / 9)/2 + 6.1svh * 16 / 9));bottom:max(2.1svh,calc((100svh - 100vw * 9 / 16)/2 + 2.1vw * 9 / 16));display:flex;align-items:center;justify-content:space-between;gap:26px;min-width:146px;padding:11px 19px;font-size:clamp(14px,1.1vw,22px);letter-spacing:.12em;animation:familyNextBreath 6s ease-in-out infinite}
+#family-archive .family-archive-sound{right:17%;top:max(3.8svh,calc((100svh - 100vw * 9 / 16)/2 + 3.8vw * 9 / 16));padding:6px 11px;border-color:#b5915833;background:#28101855;font:12px Arial,'PingFang SC',sans-serif;letter-spacing:.06em;color:#d2b394;box-shadow:none}
+#family-archive .family-archive-next:hover,#family-archive .family-archive-sound:hover{background:#61333ade;border-color:#dec58cac;box-shadow:0 0 22px #b48f5622}
+#family-archive button:focus-visible{outline:2px solid #ead6a5;outline-offset:4px}#family-archive button:active{transform:translateY(1px)}
+#family-archive .family-archive-next:disabled{cursor:wait;opacity:.7;animation:none}
+.family-archive-status{position:absolute;bottom:9%;left:50%;transform:translateX(-50%);margin:0;padding:10px 20px;background:#251018ed;border:1px solid #a37a4d66;color:#e6cfb5;font:14px 'PingFang SC',sans-serif;text-align:center;z-index:3}
+body.family-archive-active #preview-nav{visibility:hidden;pointer-events:none}
+#police-visit.family-film-pending{opacity:0;pointer-events:none}
+#police-visit.family-film-crossfade .police-visit-stage{animation:none}
+@keyframes familyNextBreath{0%,100%{box-shadow:inset 0 0 16px #ddaa6d08,0 3px 16px #10020944}50%{box-shadow:inset 0 0 20px #ddaa6d12,0 0 22px #b48f5633}}
+@media(max-width:700px){#family-archive .family-archive-next{min-width:110px;padding:8px 12px;right:6%;bottom:2%}#family-archive .family-archive-sound{right:25%;font-size:10px;top:3.5%;padding:5px 7px}}
+@media(prefers-reduced-motion:reduce){#family-archive{transition-duration:.15s}#family-archive .family-archive-next{animation:none}}
+
+/* The complete archive stays above the film until a decoded frame reaches the compositor. */
+#family-archive.family-handoff{z-index:310;transition:opacity .8s cubic-bezier(.22,1,.36,1)}
+#family-archive.family-handoff.family-fadeout{opacity:0;pointer-events:none}
+#police-visit.family-film-crossfade{opacity:1;transition:none}
+
+/* These layers live under body, outside the size-contained game canvas. */
+body.family-archive-active,body.police-visit-active{overflow:hidden}
+#family-archive,#police-visit{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;inset:0;contain:none}
+#police-visit.family-film-crossfade .police-visit-stage{background:#050505 url('family-chart/assets/police-opening-poster.jpg') center/contain no-repeat;animation:none!important}
+#police-visit.family-film-crossfade #police-visit-video{background:transparent;transform:translateZ(0);backface-visibility:hidden}

@@ -1,0 +1,13 @@
+/* Transparent torn remnants cast shadows along the actual paper edge. */
+.figure-strip .location-photo.torn-photo {
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(1px 2px 1px #0009) drop-shadow(3px 5px 4px #0007);
+}
+.figure-strip .torn-photo img { border-radius: 0; }
+.figure-strip .torn-photo::after { display: none; }
+.figure-strip .torn-photo:hover, .figure-strip .torn-photo:focus-visible {
+  box-shadow: none;
+  filter: brightness(1.1) drop-shadow(2px 5px 3px #000a);
+}

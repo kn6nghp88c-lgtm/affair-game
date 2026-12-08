@@ -1,0 +1,30 @@
+/* Keep the original board underneath the video, so both directions dissolve. */
+#player-game #story-viewer[data-mode="character"]{
+  opacity:0;transition:opacity .72s cubic-bezier(.22,1,.36,1);animation:none;
+}
+#player-game #story-viewer[data-mode="character"].character-ready{opacity:1}
+#player-game #story-viewer[data-mode="character"].character-transition-out{opacity:0;animation:none;pointer-events:none}
+#player-game #story-viewer[data-mode="character"] .story-stage{
+  animation:none;opacity:1;filter:none;transform:scale(1.025);
+  transition:transform 1s cubic-bezier(.22,1,.36,1);
+}
+#player-game #story-viewer[data-mode="character"].character-ready .story-stage{transform:scale(1)}
+#player-game #story-viewer[data-mode="character"].character-transition-out .story-stage{animation:none;opacity:1;filter:none;transform:scale(1.015)}
+#player-game .case-select-panel.is-launching::after{
+  content:"正在载入人物影像…";inset:auto 0 7%;text-align:center;background:none;
+  color:var(--case-accent,#cabc94);font:12px/1.5 sans-serif;letter-spacing:.15em;
+  animation:character-pv-loading 1.6s ease-in-out infinite;
+}
+#player-game .case-select-panel.is-launching{pointer-events:none}
+#player-game #story-viewer[data-mode="character"] .character-play-fallback{
+  position:absolute;z-index:14;left:50%;top:50%;transform:translate(-50%,-50%);
+  padding:16px 26px;background:#252621eF;color:#e1d7bd;border:1px solid #9e8a65;
+  border-radius:4px;cursor:pointer;font:15px/1.4 sans-serif;
+}
+#player-game .character-play-fallback[hidden]{display:none}
+@keyframes character-pv-loading{0%,100%{opacity:.5}50%{opacity:1}}
+.stage.reduce-motion #player-game #story-viewer[data-mode="character"],
+.stage.reduce-motion #player-game #story-viewer[data-mode="character"] .story-stage{transition:none;transform:none}
+@media(prefers-reduced-motion:reduce){
+  #player-game #story-viewer[data-mode="character"],#player-game #story-viewer[data-mode="character"] .story-stage{transition:none;transform:none}
+}

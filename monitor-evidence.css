@@ -1,0 +1,49 @@
+.sim-evidence-capture{width:13cqw;aspect-ratio:1;transform:none;cursor:zoom-in}
+.sim-evidence-capture img{object-fit:contain;filter:none}
+.sim-evidence-capture img:not([src]){visibility:hidden}
+.sim-evidence-capture span{font-size:clamp(8px,.6cqw,12px);padding:3px}
+.sim-evidence-archive{margin-top:12px;border-top:1px solid #73534666;padding-top:10px}
+.sim-evidence-archive h3{margin:0 0 8px;font:600 clamp(10px,.8cqw,15px) sans-serif;color:#e5c7ad}
+#sim-evidence-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:23cqw;overflow:auto}
+#sim-evidence-gallery>p{grid-column:1/-1;color:#b7a292;font-size:10px;line-height:1.5;margin:0}
+#sim-evidence-gallery button{padding:4px;border:1px solid #8c6854;background:#21130d;color:#e3c6ac;text-align:left;cursor:zoom-in}
+#sim-evidence-gallery img{width:100%;aspect-ratio:1;object-fit:contain;display:block}
+#sim-evidence-gallery span{display:block;font:clamp(8px,.55cqw,12px)/1.5 sans-serif;margin-top:3px}
+#sim-evidence-gallery small{display:block;color:#ad9987}
+.sim-evidence-viewer{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:#070706ed;padding:24px;overflow:auto}
+.sim-evidence-viewer[hidden]{display:none}
+.sim-evidence-sheet{position:relative;width:min(1100px,95vw);padding:24px;background:#211b16;border:1px solid #9c805c;color:#dfcfb7;box-shadow:0 18px 70px #0008}
+.sim-evidence-sheet h2{font:500 18px/1.5 sans-serif;margin:0 34px 18px 0}
+#sim-evidence-viewer-close{position:absolute;right:12px;top:8px;font-size:28px;color:#dfcfb7;border:0;background:none;cursor:pointer}
+.sim-evidence-images{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:center}
+.sim-evidence-images figure{margin:0;min-width:0}
+.sim-evidence-images img{width:100%;max-height:65vh;object-fit:contain;background:#0b0b09;display:block}
+.sim-evidence-images figcaption{font:12px/1.6 sans-serif;color:#b7a58f;margin-top:8px}
+#sim-evidence-download{display:inline-block;margin-top:20px;padding:10px 18px;color:#211b16;background:#b79c73;font:13px/1.5 sans-serif;text-decoration:none}
+@media(max-width:700px){.sim-evidence-images{grid-template-columns:1fr}.sim-evidence-images img{max-height:35vh}.sim-evidence-sheet{padding:16px}.sim-evidence-viewer{padding:12px}.sim-evidence-capture{width:25cqw}}
+
+#simulation-monitor .sim-characters{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#8c6854 #21130d}
+#sim-evidence-gallery{flex-shrink:0;max-height:16cqw}
+.sim-region-select{position:absolute;inset:0;z-index:40;background:#0c100e;display:flex;flex-direction:column;padding:10px;gap:6px;color:#e3d4b9}
+.sim-region-select[hidden]{display:none}
+.sim-region-title{font:10px/1.4 monospace;letter-spacing:.1em;color:#c8b38d;flex-shrink:0}
+.sim-region-canvas{position:relative;flex:1;min-height:0;cursor:crosshair;touch-action:none;user-select:none;outline:0;overflow:hidden}
+.sim-region-canvas:focus-visible{outline:1px solid #bda47d;outline-offset:2px}
+.sim-region-canvas img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+.sim-region-box{position:absolute;border:2px solid #dbbf82;background:#dbbf8212;box-shadow:0 0 0 150vmax #05080655;pointer-events:none}
+.sim-region-box[hidden]{display:none}
+.sim-region-box::after{content:"选取范围";position:absolute;top:-19px;left:-2px;background:#dbbf82;color:#241e12;padding:2px 5px;font:10px/1.2 sans-serif;white-space:nowrap}
+.sim-region-box.invalid{border-color:#d77d6d;background:#d77d6d20}
+.sim-region-box.invalid::after{background:#d77d6d;content:"未匹配人物"}
+.sim-region-toolbar{display:flex;align-items:center;gap:8px;flex-shrink:0;position:relative;z-index:1;background:#0c100e}
+.sim-region-toolbar p{flex:1;margin:0;font:11px/1.5 sans-serif;color:#d6c5a8}
+.sim-region-toolbar button{border:1px solid #8a7857;background:#b9a079;color:#201b13;cursor:pointer;padding:7px 12px;white-space:nowrap;font:11px/1.3 sans-serif}
+.sim-region-toolbar button:disabled{opacity:.4;cursor:default}
+#sim-region-cancel{background:transparent;color:#c7b79a}
+#sim-dialogue-text{min-height:2.8em}
+#sim-dialogue-text::after{content:"";display:inline-block;width:2px;height:.95em;margin-left:4px;vertical-align:-.08em;background:#e6c59c;animation:sim-type-caret .7s steps(1,end) infinite}
+#sim-dialogue-text.is-typing::after{animation:none;opacity:1}
+@keyframes sim-type-caret{0%,49%{opacity:1}50%,100%{opacity:0}}
+.stage.reduce-motion #sim-dialogue-text::after{animation:none;opacity:1}
+@media(prefers-reduced-motion:reduce){#sim-dialogue-text::after{animation:none;opacity:1}}
+@media(max-width:700px){.sim-region-select{padding:7px}.sim-region-toolbar{flex-wrap:wrap;gap:5px}.sim-region-toolbar p{flex-basis:100%;font-size:10px}.sim-region-toolbar button{padding:5px 10px}.sim-region-title{font-size:9px}}

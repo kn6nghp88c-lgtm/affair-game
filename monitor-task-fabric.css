@@ -1,0 +1,104 @@
+/* Task panels share the fabric vocabulary of the approved dialogue. */
+#simulation-monitor .sim-investigation-overlay{isolation:isolate;left:4%;right:4%;bottom:5%;padding:1.55cqw 1.9cqw 1.7cqw;border:0;background:none;box-shadow:none;filter:drop-shadow(0 .6cqw .7cqw #0009);gap:.55cqw 1.2cqw}
+#simulation-monitor .sim-investigation-overlay::before,#simulation-monitor .sim-investigation-overlay::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
+#simulation-monitor .sim-investigation-overlay::before{inset:.4cqw -.35cqw -.45cqw .6cqw;background:linear-gradient(#5d0b2155,#5d0b2155),url('assets/task-fabric-red-detail.png') center/cover;transform:rotate(-1deg);clip-path:polygon(1% 2%,28% 0,49% 3%,77% 0,99% 4%,98% 42%,100% 74%,98% 99%,72% 96%,48% 100%,25% 97%,0 99%,1% 58%)}
+#simulation-monitor .sim-investigation-overlay::after{background:linear-gradient(100deg,#02140a55,#02140a33),url('assets/task-fabric-green-detail.png') center/cover;clip-path:polygon(0 6%,16% 2%,34% 4%,58% 0,81% 3%,99% 1%,98% 28%,100% 67%,98% 95%,76% 99%,49% 96%,27% 100%,1% 96%,2% 61%)}
+#simulation-monitor .sim-investigation-header{gap:.65cqw;align-items:center;color:#e7d6b7;font:500 clamp(11px,.75cqw,15px) "Songti SC",serif;letter-spacing:.12em}
+#simulation-monitor #sim-investigation-tag{display:inline-block;padding:.35cqw .9cqw .45cqw;transform:rotate(-2deg);background:url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(3% 0,100% 5%,97% 91%,3% 100%,0 35%);font:600 clamp(13px,.95cqw,19px) "Songti SC",serif;color:#f7e6cc}
+#simulation-monitor .sim-investigation-pulse{display:none}
+#simulation-monitor #sim-investigation-status{color:#c5c7a9;font-weight:400}
+#simulation-monitor #sim-investigation-timer{color:#e4c39a;font:italic clamp(17px,1.25cqw,25px) Georgia,serif;border:0;background:none;box-shadow:none}
+#simulation-monitor #sim-investigation-title{font:700 clamp(22px,1.9cqw,38px)/1.35 "Songti SC",serif;letter-spacing:.12em;color:#f0e3c9;text-shadow:0 2px 3px #0008;padding-top:.3cqw}
+#simulation-monitor #sim-investigation-prompt{font:400 clamp(15px,1.02cqw,21px)/1.65 "Songti SC",serif;color:#d4d4bb;letter-spacing:.045em;max-width:38cqw}
+#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-region-search:not(:disabled){border:0;background:linear-gradient(#660d1b44,#660d1b44),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(2% 5%,98% 0,96% 37%,100% 92%,72% 98%,0 100%,2% 55%);box-shadow:none;padding:.65cqw 1.4cqw .8cqw;color:#ffe7cc;font:600 clamp(16px,1.1cqw,22px) "Songti SC",serif;letter-spacing:.1em}
+#simulation-monitor .sim-evidence-capture{padding:.45cqw .45cqw .7cqw;background:#d8c9a9;border:0;box-shadow:0 .3cqw .6cqw #0008;transform:rotate(3deg);clip-path:polygon(0 2%,97% 0,100% 98%,3% 100%)}
+#simulation-monitor .sim-evidence-guide{border:0;background:#14271c;box-shadow:none;color:#e4d7bc}
+#simulation-monitor .sim-evidence-guide strong{font:600 clamp(15px,1.15cqw,23px) "Songti SC",serif;letter-spacing:.1em}
+#simulation-monitor .sim-evidence-guide small{font:400 clamp(11px,.75cqw,15px)/1.6 "Songti SC",serif;color:#b7bda4}
+#simulation-monitor .sim-evidence-capture>span{font-family:"Songti SC",serif;color:#453a2b;background:none}
+/* The selection workspace remains full size; fabric is confined to its title and footer. */
+#simulation-monitor .sim-region-select{isolation:isolate;background:linear-gradient(#03110933,#03110955),url('assets/task-fabric-green-detail.png') center/cover;border:0;box-shadow:none;padding:1cqw 1.1cqw;gap:.75cqw}
+#simulation-monitor .sim-region-title{align-self:flex-start;max-width:90%;padding:.45cqw 1.2cqw .6cqw;background:url('assets/task-fabric-red-detail.png') center/cover;transform:rotate(-.7deg);clip-path:polygon(1% 4%,99% 0,97% 90%,61% 100%,0 95%);color:#f0dec3;font:600 clamp(15px,1.15cqw,23px)/1.5 "Songti SC",serif;letter-spacing:.08em}
+#simulation-monitor .sim-region-toolbar{background:none;padding:.5cqw .6cqw .7cqw;gap:.8cqw}
+#simulation-monitor #sim-region-status{font:400 clamp(14px,.95cqw,19px)/1.5 "Songti SC",serif;color:#e0dac2}
+#simulation-monitor #sim-region-cancel{border:0;background:none;box-shadow:none;font:500 clamp(14px,1cqw,20px) "Songti SC",serif;letter-spacing:.1em;color:#c6c6ac;text-decoration:underline;text-underline-offset:.4em}
+#simulation-monitor .sim-region-box{border:0;background:#cfb17b08;box-shadow:0 0 0 150vmax #02080566}
+#simulation-monitor .sim-region-box::before{content:'';position:absolute;inset:-3px;background:url('assets/evidence-hand-outline.svg') center/100% 100% no-repeat;filter:drop-shadow(0 1px 2px #000);pointer-events:none}
+#simulation-monitor .sim-region-box::after{top:-1.7cqw;left:-.25cqw;background:url('assets/task-fabric-red-detail.png') center/cover;padding:.2cqw .8cqw .3cqw;transform:rotate(-2deg);clip-path:polygon(3% 0,98% 6%,100% 90%,0 100%);font:500 clamp(11px,.7cqw,14px) "Songti SC",serif;color:#ffe5c7;letter-spacing:.1em}
+#simulation-monitor .sim-region-box.invalid::before{filter:sepia(1) saturate(3) hue-rotate(315deg)}
+#simulation-monitor .sim-investigation-toast{background:linear-gradient(#07170dcc,#07170dcc),url('assets/task-fabric-green-detail.png') center/cover;border:0;box-shadow:0 4px 15px #0007;clip-path:polygon(1% 8%,98% 0,100% 92%,2% 100%,0 45%);font-family:"Songti SC",serif;padding:.75cqw 1.4cqw;color:#eadcc1}
+@media(max-width:900px){#simulation-monitor #sim-investigation-title{font-size:20px}#simulation-monitor #sim-investigation-prompt{font-size:14px}#simulation-monitor .sim-region-title{font-size:13px}#simulation-monitor #sim-region-status{font-size:12px}}
+/* Evidence viewer lives outside the monitor DOM; give it the same cloth treatment. */
+.sim-evidence-viewer{background:#020805e8;backdrop-filter:blur(5px)}
+.sim-evidence-viewer .sim-evidence-sheet,#simulation-monitor .sim-finale-panel{isolation:isolate;position:relative;background:none;border:0;border-radius:0;box-shadow:none;padding:clamp(22px,2.5vw,48px);color:#ece1c9;filter:drop-shadow(0 15px 30px #0009)}
+.sim-evidence-viewer .sim-evidence-sheet::before,#simulation-monitor .sim-finale-panel::before,.sim-evidence-viewer .sim-evidence-sheet::after,#simulation-monitor .sim-finale-panel::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
+.sim-evidence-viewer .sim-evidence-sheet::before,#simulation-monitor .sim-finale-panel::before{inset:8px -7px -9px 9px;background:linear-gradient(#630a1d44,#630a1d44),url('assets/task-fabric-red-detail.png') center/cover;transform:rotate(-.8deg);clip-path:polygon(1% 2%,27% 0,49% 2%,73% 0,99% 3%,98% 36%,100% 64%,98% 99%,71% 97%,43% 100%,19% 97%,0 99%,1% 49%)}
+.sim-evidence-viewer .sim-evidence-sheet::after,#simulation-monitor .sim-finale-panel::after{background:linear-gradient(110deg,#04180d55,#061b0e33),url('assets/task-fabric-green-detail.png') center/cover;clip-path:polygon(0 3%,18% 1%,34% 3%,57% 0,79% 2%,99% 1%,98% 24%,100% 67%,98% 96%,77% 99%,52% 97%,28% 100%,1% 97%,2% 60%)}
+.sim-evidence-viewer .sim-evidence-sheet h2,#simulation-monitor .sim-finale h2{font:700 clamp(23px,2vw,38px)/1.4 "Songti SC",serif;color:#f1e4cb;letter-spacing:.1em}
+.sim-evidence-viewer .sim-evidence-images figure{padding:9px 9px 16px;background:#d4c6a7;border:0;box-shadow:0 6px 12px #0006;transform:rotate(-1deg);clip-path:polygon(0 1%,99% 0,100% 98%,1% 100%)}
+.sim-evidence-viewer .sim-evidence-images figure:nth-child(2){transform:rotate(2deg)}
+.sim-evidence-viewer .sim-evidence-images figcaption{font:500 14px/1.7 "Songti SC",serif;color:#453c2c;letter-spacing:.06em}
+.sim-evidence-viewer #sim-evidence-download,#simulation-monitor .sim-finale-enter{border:0;background:linear-gradient(#690e1d33,#690e1d33),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(2% 4%,99% 0,97% 35%,100% 93%,1% 100%,0 53%);box-shadow:none;border-radius:0;padding:12px 25px;font:600 clamp(16px,1.2vw,23px) "Songti SC",serif;color:#ffead0;letter-spacing:.1em}
+.sim-evidence-viewer #sim-evidence-viewer-close{right:22px;top:18px;color:#d9c8a8;font:300 30px Georgia,serif;border:0;background:none}
+#simulation-monitor .sim-finale{background:#020805d9;backdrop-filter:blur(4px)}
+#simulation-monitor .sim-finale-panel>small{display:inline-block;padding:.45em 1.1em;background:url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(1% 6%,98% 0,100% 92%,0 100%);transform:rotate(-1deg);font:500 clamp(11px,.75cqw,15px) "Songti SC",serif;color:#e6cfad;letter-spacing:.12em}
+#simulation-monitor .sim-finale-panel>p{font:400 clamp(16px,1.05cqw,22px)/1.85 "Songti SC",serif;color:#d4d1b7;letter-spacing:.045em}
+#simulation-monitor .sim-finale-grid{gap:1.5cqw;background:none;border:0}
+#simulation-monitor .sim-finale-grid>*{padding:1cqw;background:#d6c7a6;border:0;border-radius:0;box-shadow:0 .35cqw .7cqw #0006;transform:rotate(-2deg);color:#3e3628;clip-path:polygon(0 1%,98% 0,100% 97%,1% 100%);font-family:"Songti SC",serif}
+#simulation-monitor .sim-finale-grid>:nth-child(2){transform:rotate(1.5deg)}
+#simulation-monitor .sim-finale-grid>:nth-child(3){transform:rotate(-.5deg)}
+#simulation-monitor .sim-finale-grid strong,#simulation-monitor .sim-finale-grid small{color:#453b29;font-family:"Songti SC",serif}
+#simulation-monitor #sim-evidence-gallery button{padding:.35cqw .35cqw .6cqw;border:0;background:#cfc0a1;box-shadow:none;transform:rotate(-1deg);clip-path:polygon(0 2%,98% 0,100% 97%,2% 100%);color:#3e362a}
+#simulation-monitor #sim-evidence-gallery button:nth-child(even){transform:rotate(2deg)}
+#simulation-monitor #sim-evidence-gallery span,#simulation-monitor #sim-evidence-gallery small{font-family:"Songti SC",serif;color:#4c412f}
+#simulation-monitor .sim-region-select button:focus-visible,#simulation-monitor .sim-investigation-action:focus-visible,#simulation-monitor .sim-finale-enter:focus-visible{outline:2px solid #f2ddad;outline-offset:-5px}
+
+/* Let the supplied pile and woven fibres remain visible, including inactive actions. */
+#simulation-monitor .sim-region-select{padding:1.35cqw 1.2cqw 1cqw;clip-path:polygon(0 2%,17% 0,36% 1%,58% 0,79% 2%,100% 1%,99% 25%,100% 58%,99% 98%,74% 100%,50% 98%,24% 100%,0 98%,1% 66%)}
+#simulation-monitor .sim-region-title{margin:.35cqw .35cqw 0;flex-shrink:0;transform:rotate(-.7deg);line-height:1.65;text-shadow:0 1px 2px #250608}
+#simulation-monitor .sim-region-toolbar{flex-shrink:0;background:none}
+#simulation-monitor #sim-region-search:disabled{border:0;border-radius:0;background:linear-gradient(#25060b55,#25060b55),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(2% 4%,98% 0,96% 37%,100% 93%,1% 100%,0 55%);box-shadow:none;font-family:"Songti SC",serif;color:#e6cbb0;opacity:.55}
+#simulation-monitor #sim-region-image{filter:grayscale(1) sepia(.22) hue-rotate(55deg) saturate(.55) brightness(.86) contrast(.67)}
+#simulation-monitor .sim-region-canvas{outline:0;border:0;box-shadow:none}
+#simulation-monitor #sim-investigation-title,#simulation-monitor #sim-investigation-prompt,#simulation-monitor #sim-region-status{ text-shadow:0 1px 3px #001a0a,0 1px 7px #00120899}
+/* Raised fabric: red instruction patch, layered cloth edges and directional light. */
+#simulation-monitor .sim-evidence-guide{inset:.38cqw .38cqw .68cqw;background:linear-gradient(135deg,#ffbd8b19,transparent 40%,#28020b55),url('assets/task-fabric-red-detail.png') center/cover;color:#fff0d3;box-shadow:inset 1px 2px 1px #ffd8aa55,inset -2px -3px 3px #24030dbb,0 3px 5px #0009;clip-path:polygon(1% 1%,98% 0,100% 96%,2% 100%,0 45%);gap:.5cqw;padding:.7cqw;box-sizing:border-box}
+#simulation-monitor .sim-evidence-guide strong{color:#fff0d1;font-weight:800;text-shadow:0 2px 2px #36040c;letter-spacing:.12em}
+#simulation-monitor .sim-evidence-guide small{color:#f2d5b2;font-size:clamp(11px,.78cqw,16px);text-shadow:0 1px 2px #36040c}
+#simulation-monitor .sim-guide-reticle{border:0;width:3.4cqw;height:3.4cqw;min-width:28px;min-height:28px;background:linear-gradient(#ffe7bd,#ffe7bd) left top/32% 2px no-repeat,linear-gradient(#ffe7bd,#ffe7bd) left top/2px 32% no-repeat,linear-gradient(#ffe7bd,#ffe7bd) right top/32% 2px no-repeat,linear-gradient(#ffe7bd,#ffe7bd) right top/2px 32% no-repeat,linear-gradient(#ffe7bd,#ffe7bd) left bottom/32% 2px no-repeat,linear-gradient(#ffe7bd,#ffe7bd) left bottom/2px 32% no-repeat,linear-gradient(#ffe7bd,#ffe7bd) right bottom/32% 2px no-repeat,linear-gradient(#ffe7bd,#ffe7bd) right bottom/2px 32% no-repeat;box-shadow:none;filter:drop-shadow(0 2px 1px #370511);animation:none}
+#simulation-monitor .sim-guide-reticle::before{left:33%;right:33%;top:19%;bottom:auto;height:32%;width:auto;border-radius:50%;background:#ffe7bd}
+#simulation-monitor .sim-guide-reticle::after{left:22%;right:22%;top:57%;bottom:13%;width:auto;height:auto;border-radius:60% 60% 15% 15%;background:#ffe7bd}
+#simulation-monitor .sim-evidence-capture{filter:drop-shadow(.3cqw .5cqw .3cqw #0009);box-shadow:inset 0 2px 1px #fff4d099,inset -2px -3px 2px #776247;transform:perspective(800px) rotateY(-8deg) rotateZ(3deg)}
+#simulation-monitor .sim-investigation-overlay{filter:drop-shadow(0 .18cqw 0 #1b0a0b) drop-shadow(.35cqw .9cqw .65cqw #000b)}
+#simulation-monitor .sim-investigation-overlay::before{filter:drop-shadow(0 2px 1px #250509);background-image:linear-gradient(135deg,#f8bd8d22,transparent 48%,#27020e55),url('assets/task-fabric-red-detail.png')}
+#simulation-monitor .sim-investigation-overlay::after{background-image:linear-gradient(135deg,#c5dbb22b 0,transparent 25%,#0015091a 65%,#000b 100%),url('assets/task-fabric-green-detail.png');filter:drop-shadow(0 3px 1px #0009)}
+#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-region-search:not(:disabled){background-image:linear-gradient(135deg,#ffd4a22b,transparent 40%,#36051177),url('assets/task-fabric-red-detail.png');box-shadow:inset 0 2px 1px #eeb68c66,inset 0 -3px 2px #30051099;filter:drop-shadow(0 3px 2px #0008);transition:filter .2s,transform .2s}
+#simulation-monitor .sim-investigation-action:hover,#simulation-monitor #sim-region-search:not(:disabled):hover{filter:brightness(1.16) drop-shadow(0 4px 3px #0009);transform:translateY(-1px)}
+#simulation-monitor .sim-investigation-action:active,#simulation-monitor #sim-region-search:not(:disabled):active{transform:translateY(1px);filter:brightness(.95)}
+#simulation-monitor .sim-region-select{background-image:linear-gradient(135deg,#b5d09a20,transparent 35%,#0008),url('assets/task-fabric-green-detail.png');box-shadow:inset 2px 3px 2px #cad6ad2b,inset -3px -4px 5px #000a;filter:drop-shadow(0 4px 2px #000a)}
+#simulation-monitor .sim-region-title,#simulation-monitor #sim-investigation-tag{background-image:linear-gradient(135deg,#ffd6b133,transparent 40%,#30040d66),url('assets/task-fabric-red-detail.png');box-shadow:inset 0 2px 1px #efbd9666,inset 0 -2px 1px #3f071388;filter:drop-shadow(1px 3px 2px #0008)}
+.sim-evidence-viewer .sim-evidence-sheet::after,#simulation-monitor .sim-finale-panel::after{background-image:linear-gradient(135deg,#b9d49c29,transparent 33%,#0009),url('assets/task-fabric-green-detail.png');filter:drop-shadow(0 4px 2px #000a)}
+
+/* Display source footage in its original colors. */
+#simulation-monitor #sim-video,#simulation-monitor #sim-region-image{filter:none!important}
+/* Three character signals, with a soft task reminder pulse. */
+#simulation-monitor{--case-purple:#c6a1e5;--case-green:#b4ce92;--case-coral:#ed977b;--case-accent:var(--case-purple)}
+#simulation-monitor:has(.character-switch[data-character="marco"].active){--case-accent:var(--case-green)}
+#simulation-monitor:has(.character-switch[data-character="manman"].active){--case-accent:var(--case-coral)}
+#simulation-monitor .character-switch[data-character="meiyun"]{--person-ink:var(--case-purple)}
+#simulation-monitor .character-switch[data-character="marco"]{--person-ink:var(--case-green)}
+#simulation-monitor .character-switch[data-character="manman"]{--person-ink:var(--case-coral)}
+#simulation-monitor .character-switch strong,#simulation-monitor .character-switch.active::after{color:var(--person-ink)}
+#simulation-monitor .character-switch em{color:color-mix(in srgb,var(--person-ink) 65%,#c7bda4)}
+#simulation-monitor .character-switch img{border-bottom:2px solid var(--person-ink)}
+#simulation-monitor .sim-heading .sim-task-cue{color:var(--case-accent);animation:sim-task-reminder 2.8s ease-in-out infinite;text-shadow:0 1px 2px #1b0704,0 0 7px color-mix(in srgb,var(--case-accent) 25%,transparent)}
+#simulation-monitor .sim-task-cue svg{stroke:var(--case-accent)}
+@keyframes sim-task-reminder{0%,100%{opacity:1}50%{opacity:.38}}
+#simulation-monitor #sim-progress{background:linear-gradient(180deg,color-mix(in srgb,var(--case-accent) 45%,#3a3025),var(--case-accent) 48%,color-mix(in srgb,var(--case-accent) 60%,#3a3025));box-shadow:inset 0 1px 1px #fff3}
+#simulation-monitor #sim-playhead{border-color:var(--case-accent)}
+#simulation-monitor #sim-investigation-status,#simulation-monitor .sim-aside-head::before,#simulation-monitor .sim-investigation-progress-label b{color:var(--case-accent)}
+#simulation-monitor #sim-investigation-tag,#simulation-monitor .sim-region-title{color:var(--case-accent)}
+#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-region-search:not(:disabled){color:var(--case-accent)}
+#simulation-monitor .sim-guide-reticle{filter:drop-shadow(0 2px 1px #370511) drop-shadow(0 0 4px color-mix(in srgb,var(--case-accent) 35%,transparent))}
+.stage.reduce-motion #simulation-monitor .sim-heading .sim-task-cue{animation:none}
+@media(prefers-reduced-motion:reduce){#simulation-monitor .sim-heading .sim-task-cue{animation:none}}

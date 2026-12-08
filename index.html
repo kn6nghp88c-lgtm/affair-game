@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f0eee4"><title>大喇叭 — 全网热帖 · affair</title><link rel="stylesheet" href="styles.css?v=20261121-pressed19"><link rel="stylesheet" href="ambient-motion.css?v=20261121-2"><link rel="stylesheet" href="card-layout.css?v=2"><link rel="stylesheet" href="bilingual-title.css?v=2"><link rel="stylesheet" href="velvet-card.css?v=1"><link rel="stylesheet" href="card-finish.css?v=1"><link rel="stylesheet" href="card-context.css?v=1"><link rel="stylesheet" href="archive-portraits.css?v=3"><link rel="stylesheet" href="torn-photos.css?v=1"><link rel="stylesheet" href="letterpress.css?v=3"><link rel="stylesheet" href="surveillance-ui.css?v=signal-lamps-20261121"><link rel="stylesheet" href="theme-overrides.css?v=2"><link rel="stylesheet" href="blind-deboss.css?v=2"><link rel="stylesheet" href="simulation-monitor.css?v=investigation-20261123-2"><link rel="stylesheet" href="monitor-label.css?v=1"><link rel="stylesheet" href="game-flow.css?v=police-single-click-20261123-3"><link rel="stylesheet" href="preview-nav.css?v=2"><link rel="stylesheet" href="feed-fabric.css?v=comments-20261123"><link rel="stylesheet" href="feed-motion.css?v=2"><link rel="stylesheet" href="character-pv.css?v=1"><link rel="stylesheet" href="monitor-evidence.css?v=dialogue-fast-1"><link rel="stylesheet" href="interrogation.css?v=1"><link rel="stylesheet" href="monitor-crimson.css?v=20261124-complete-2"><link rel="stylesheet" href="monitor-quiet.css?v=20261124-2">
+<link rel="stylesheet" href="monitor-editorial.css?v=20261124-5">
+<link rel="stylesheet" href="monitor-dialogue-fabric.css?v=20261124-1">
+<link rel="stylesheet" href="hotel-checkin.css?v=20261124-one-click-checkin">
+<link rel="stylesheet" href="monitor-task-fabric.css?v=20261124-6">
+<link rel="stylesheet" href="monitor-refined.css?v=20261124-1">
+<link rel="stylesheet" href="monitor-red-archive.css?v=20261124-5">
+<link rel="stylesheet" href="monitor-transition.css?v=20261124-2">
+<link rel="stylesheet" href="investigation-completion.css?v=2">
+<link rel="stylesheet" href="game-viewport.css?v=20261124-2"><link rel="stylesheet" href="family-bridge.css?v=20261124-audio-cover-4"><link rel="stylesheet" href="affair-hints.css?v=20261124-1"></head>
+<body>
+<main class="stage" aria-label="affair 主菜单">
+  <div class="scene" aria-hidden="true"><img class="collage-base" src="assets/user-collage-background.jpg" alt=""></div>
+  <div class="evidence-props" aria-hidden="true"><img class="tie-cutout" src="assets/tie.svg" alt=""><img class="heel-cutout" src="assets/heel.svg" alt=""></div>
+  <div class="paper" aria-hidden="true"></div><div class="scanlines" aria-hidden="true"></div><div class="tracking-frame" aria-hidden="true"><span>CAM 01 / LIVE FEED</span><i class="recording"><span class="rec-dot"></span><span>REC</span></i><b>NO ONE IS OFF THE RECORD.</b></div><div class="grain" aria-hidden="true"></div>
+  <header><a class="wordmark" href="#" aria-label="返回主菜单"><span class="brand-symbol">a.</span><span>AN INTERACTIVE FILM<br><b>一场关于秘密的游戏</b></span></a><div class="tools"><button id="sound" class="tool" aria-label="开启声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM16 9l5 6m0-6-5 6"/></svg></button><button id="fullscreen" class="tool" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></div></header>
+  <div class="title-block"><div class="title-monitor"><div class="title-collage" role="img" aria-label="全员有染"></div><div class="title-monitor-hud" aria-hidden="true"><span>CAM 00 / PRIVATE LIVES</span><i class="recording"><span class="rec-dot"></span><span>REC</span></i></div><span class="title-monitor-id" aria-hidden="true">SUBJECT: ALL / SIGNAL LOCKED</span></div><h1 aria-label="affair"><img class="crt-logo" src="assets/logo-title.svg" alt="affair"></h1><div class="subtitle"><i></i><span>每个人，都有不能说的秘密。</span></div></div>
+  <nav class="menu" aria-label="游戏主菜单">
+    <div class="card-slot"><button class="menu-item current" data-action="start"><span class="number">01</span><span class="label">开始游戏<small>CHECK IN</small></span><span class="card-tech" aria-hidden="true"><i class="card-chip"><img src="assets/afaire-tower-watermark.png" alt=""></i><svg viewBox="0 0 16 20"><path d="M3 7q3 3 0 6M6 4q6 6 0 12M9 1q9 9 0 18"/></svg></span><span class="arrow">↗</span></button></div>
+    <div class="card-slot"><button class="menu-item" data-action="continue" disabled title="尚无存档"><span class="number">02</span><span class="label">继续游戏<small>NO SAVED STORY</small></span><span class="card-tech" aria-hidden="true"><i class="card-chip"><img src="assets/afaire-tower-watermark.png" alt=""></i><svg viewBox="0 0 16 20"><path d="M3 7q3 3 0 6M6 4q6 6 0 12M9 1q9 9 0 18"/></svg></span><span class="lock" aria-label="尚无存档">—</span></button></div>
+    <div class="card-slot"><button class="menu-item" data-action="archive"><span class="number">03</span><span class="label">人物档案<small>BEHIND THE SCENES</small></span><span class="card-tech" aria-hidden="true"><i class="card-chip"><img src="assets/afaire-tower-watermark.png" alt=""></i><svg viewBox="0 0 16 20"><path d="M3 7q3 3 0 6M6 4q6 6 0 12M9 1q9 9 0 18"/></svg></span><span class="arrow">↗</span></button></div>
+    <div class="card-slot"><button class="menu-item" data-action="settings"><span class="number">04</span><span class="label">游戏设置<small>MAKE YOURSELF AT HOME</small></span><span class="card-tech" aria-hidden="true"><i class="card-chip"><img src="assets/afaire-tower-watermark.png" alt=""></i><svg viewBox="0 0 16 20"><path d="M3 7q3 3 0 6M6 4q6 6 0 12M9 1q9 9 0 18"/></svg></span><span class="arrow">↗</span></button></div>
+    <div class="card-slot"><button class="menu-item" data-action="exit"><span class="number">05</span><span class="label">离开酒店<small>CHECK OUT</small></span><span class="card-tech" aria-hidden="true"><i class="card-chip"><img src="assets/afaire-tower-watermark.png" alt=""></i><svg viewBox="0 0 16 20"><path d="M3 7q3 3 0 6M6 4q6 6 0 12M9 1q9 9 0 18"/></svg></span><span class="arrow">↗</span></button></div>
+  </nav>
+  <div class="group-watermark" aria-hidden="true"><img src="assets/afaire-tower-watermark.png" alt=""></div>
+  <aside class="figure-strip" aria-label="主角关系图">
+    <svg class="relationship-lines" viewBox="0 0 480 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path d="M240 44 L119 204 L361 210 Z"/>
+<path d="M236 45 L115 207 L366 214 Z"/>
+<path d="M42 35 L240 113 L450 48 L395 262 L454 358 L82 233 L24 355 L240 113"/>
+<path d="M15 130 L395 262 L145 370 L240 113 L340 28 L82 233 L458 180"/>
+<path d="M38 35 L395 262 L330 371 L82 233 L110 35 L240 113 L458 358"/>
+<path d="M18 290 L240 113 L400 355 L82 233 L450 48"/>
+<path d="M80 234 L401 258 M83 239 L396 267 M235 112 L388 265"/>
+<g class="thread-pins"><circle cx="42" cy="35" r="3"/><circle cx="450" cy="48" r="3"/><circle cx="24" cy="355" r="3"/><circle cx="454" cy="358" r="3"/><circle cx="145" cy="370" r="3"/><circle cx="340" cy="28" r="3"/><circle cx="15" cy="130" r="3"/><circle cx="458" cy="180" r="3"/><circle cx="110" cy="35" r="3"/><circle cx="330" cy="371" r="3"/></g>
+</svg>
+    <button class="location-photo location-1 torn-photo" data-location="1" data-title="酒店审讯空间 · 01" aria-label="放大查看酒店审讯空间 · 01"><img src="assets/location-1-torn.png" alt="酒店审讯空间 · 01"></button><button class="location-photo location-2" data-location="2" data-title="酒店审讯空间 · 02" aria-label="放大查看酒店审讯空间 · 02"><img src="assets/location-2.jpg" alt="酒店审讯空间 · 02"></button><button class="location-photo location-3 torn-photo" data-location="3" data-title="陈梦雄办公室" aria-label="放大查看陈梦雄办公室"><img src="assets/location-3-torn.png" alt="陈梦雄办公室"></button><button class="location-photo location-4" data-location="4" data-title="Mary名媛学院" aria-label="放大查看Mary名媛学院"><img src="assets/location-4.jpg" alt="Mary名媛学院"></button><button class="location-photo location-5 torn-photo" data-location="5" data-title="顶楼套房" aria-label="放大查看顶楼套房"><img src="assets/location-5-torn.png" alt="顶楼套房"></button><button class="location-photo location-6 torn-photo" data-location="6" data-title="陈美云卧室" aria-label="放大查看陈美云卧室"><img src="assets/location-6-torn.png" alt="陈美云卧室"></button>
+    <button class="location-photo location-7 torn-photo" data-location="7" data-title="整形医院手术室" aria-label="放大查看整形医院手术室"><img src="assets/location-7-torn.png" alt="整形医院手术室"></button><button class="location-photo location-8" data-location="8" data-title="夜总会卫生间" aria-label="放大查看夜总会卫生间"><img src="assets/location-8.jpg" alt="夜总会卫生间"></button><button class="location-photo location-9 torn-photo" data-location="9" data-title="酒店室外泳池" aria-label="放大查看酒店室外泳池"><img src="assets/location-9-torn.png" alt="酒店室外泳池"></button><button class="location-photo location-10 torn-photo" data-location="10" data-title="陈梦雄客房外走廊" aria-label="放大查看陈梦雄客房外走廊"><img src="assets/location-10.jpg" alt="陈梦雄客房外走廊"></button><button class="location-photo location-11 torn-photo" data-location="11" data-title="酒店安保室" aria-label="放大查看酒店安保室"><img src="assets/location-11.jpg" alt="酒店安保室"></button><button class="location-photo location-12 torn-photo" data-location="12" data-title="婚礼签到及合影区" aria-label="放大查看婚礼签到及合影区"><img src="assets/location-12.jpg" alt="婚礼签到及合影区"></button>
+    <button class="figure-card card-marco" data-figure="marco" aria-label="查看马尔科角色参考">
+      <img src="assets/character-chen-mengxiong-portrait-cutout.png" alt="马尔科角色参考">
+      <span class="figure-meta"><strong>马尔科</strong><small>PERSON 02</small></span>
+    </button>
+    <button class="figure-card card-meiyun" data-figure="meiyun" aria-label="查看陈美云角色参考">
+      <img src="assets/character-chen-meiyun-portrait-cutout.png" alt="陈美云角色参考">
+      <span class="figure-meta"><strong>陈美云</strong><small>THE HOST / 03</small></span>
+    </button>
+    <button class="figure-card card-manman" data-figure="manman" aria-label="查看林曼曼角色参考">
+      <img src="assets/character-lin-manman-portrait-cutout.png" alt="林曼曼角色参考">
+      <span class="figure-meta"><strong>林曼曼</strong><small>THE WITNESS / 02</small></span>
+    </button>
+  </aside>
+  <footer><span class="edition">AFFAIR <i>／</i> 互动影游</span><div class="palette-control"><span>切换信号</span><div id="palette" role="radiogroup" aria-label="切换信号"><span class="signal-thumb" aria-hidden="true"></span><button type="button" role="radio" aria-label="荧光信号" aria-checked="true" tabindex="0" data-signal="0"><span class="signal-index">A</span>荧光</button><button type="button" role="radio" aria-label="紫色信号" aria-checked="false" tabindex="-1" data-signal="1"><span class="signal-index">B</span>紫色</button><button type="button" role="radio" aria-label="橙红信号" aria-checked="false" tabindex="-1" data-signal="2"><span class="signal-index">C</span>橙红</button></div></div><div class="monitor-watermark" aria-label="欢迎入住，爱非尔酒店。"><small aria-hidden="true">CAM 01 / HÔTEL AFFAIR</small><span class="welcome-line" aria-hidden="true">欢迎入住，爱非尔酒店。</span></div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <aside id="preview-nav" class="preview-nav" aria-label="快速跳转">
+    <button id="preview-nav-toggle" class="preview-nav-toggle" type="button" aria-expanded="false" aria-controls="preview-nav-panel"><span aria-hidden="true">☰</span><b>快速跳转</b></button>
+    <div id="preview-nav-panel" class="preview-nav-panel" hidden>
+      <div class="preview-nav-heading"><span>检查导航</span><small>PREVIEW NAV</small><button id="preview-nav-close" type="button" aria-label="收起快速跳转">×</button></div>
+      <button type="button" data-preview-target="menu"><b>01</b><span>主菜单<small>MAIN MENU</small></span></button>
+      <button type="button" data-preview-target="feed"><b>02</b><span>大喇叭网页<small>GOSSIP WEBSITE</small></span></button>
+      <button type="button" data-preview-target="family"><b>03</b><span>陈家关系图<small>CHEN FAMILY TREE</small></span></button>
+      <button type="button" data-preview-target="police"><b>04</b><span>警察视频<small>POLICE VISIT</small></span></button>
+      <button type="button" data-preview-target="monitor"><b>05</b><span>模拟监控<small>SIMULATION MONITOR</small></span></button>
+      <button type="button" data-preview-target="interrogation"><b>06</b><span>审讯片段<small>INTERROGATION · 不可跳过</small></span></button>
+      <button type="button" data-preview-target="characters"><b>07</b><span>角色卡 / 人物片段<small>CHARACTER STORIES</small></span></button>
+    </div>
+  </aside>
+
+  <section id="player-game" hidden aria-label="互动序章玩家体验">
+    <div class="game-shell">
+      <div class="game-topbar"><div class="game-brand"><img class="brand-mark brand-image" src="assets/website-logo.png" alt="大喇叭网站标识"> 大喇叭 / GOSSIP NETWORK</div><div class="game-meta"><span>序章体验版</span><button id="close-game" class="game-close" aria-label="退出序章">×</button></div></div>
+      <div class="feed-screen story-screen active" data-screen="feed">
+        <form id="search-form" class="browser-search"><img class="search-logo brand-image" src="assets/website-logo.png" alt="大喇叭网站标识"><input id="feed-search-input" class="search-input" type="search" placeholder="搜索人物、婚礼或线索" autocomplete="off" aria-label="搜索人物、婚礼或线索"><button type="submit">搜索</button></form><div id="search-hint" class="search-hint" role="status" aria-live="polite">仅搜索大喇叭公开档案：试试“婚礼”“马尔科”或“全家福”。</div>
+        <div class="hot-search"><strong>热搜</strong><div class="hot-marquee"><button type="button" data-search-term="陈家世纪婚礼"><i class="hot-label boom"><span class="hot-icon-label">爆</span><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="currentColor" d="M13 1c1 6-5 7-5 13-2-1-3-3-3-5C0 14 1 24 8 26c7 3 15-1 15-9 0-5-4-10-7-12 1 5-1 7-3 8 2-5 2-8 0-12Z"/><path class="flame-core" d="M12 14c1 4-3 5-3 8 0 3 5 5 7 1 2-3-1-6-2-7 0 2-1 3-2 3 1-2 1-3 0-5Z"/></svg></i>陈家世纪婚礼</button><button type="button" data-search-term="林曼曼"><i class="hot-label hot"><span class="hot-icon-label">热</span><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="currentColor" d="M13 1c1 6-5 7-5 13-2-1-3-3-3-5C0 14 1 24 8 26c7 3 15-1 15-9 0-5-4-10-7-12 1 5-1 7-3 8 2-5 2-8 0-12Z"/><path class="flame-core" d="M12 14c1 4-3 5-3 8 0 3 5 5 7 1 2-3-1-6-2-7 0 2-1 3-2 3 1-2 1-3 0-5Z"/></svg></i>林曼曼抢红毯</button><button type="button" data-search-term="陈梦雄"><i class="hot-label new"><span class="hot-icon-label">新</span><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="currentColor" d="m12 3 2.6 7.4L22 13l-7.4 2.6L12 23l-2.6-7.4L2 13l7.4-2.6Z"/><path fill="currentColor" opacity=".6" d="m20 1 1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/></svg></i>陈梦雄酒店套房</button><button type="button" data-search-term="马尔科"><i class="hot-label hot"><span class="hot-icon-label">热</span><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="currentColor" d="M13 1c1 6-5 7-5 13-2-1-3-3-3-5C0 14 1 24 8 26c7 3 15-1 15-9 0-5-4-10-7-12 1 5-1 7-3 8 2-5 2-8 0-12Z"/><path class="flame-core" d="M12 14c1 4-3 5-3 8 0 3 5 5 7 1 2-3-1-6-2-7 0 2-1 3-2 3 1-2 1-3 0-5Z"/></svg></i>陈美云马尔科</button></div><button type="button" id="more-hot" class="more-hot">更多热搜 ›</button></div>
+        <div class="feed-head"><div><span class="feed-kicker">大喇叭 NETWORK · 全网热帖</span><h2>婚礼现场正在发酵</h2></div><p><strong>听见风声，挖出真相。</strong><br>全网网友都在讨论这场百亿豪门婚礼。</p></div>
+        <button type="button" id="focus-search" class="feed-search">⌕ 搜索线索</button>
+        <div class="feed-layout"><aside class="feed-left"><button class="channel active" data-channel="recommend"><i class="channel-icon" aria-hidden="true">⌂</i> <span>首页信息流</span></button><button class="channel" data-channel="following"><i class="channel-icon" aria-hidden="true">◌</i> <span>我的关注</span></button><button class="channel" data-channel="hot"><i class="channel-icon" aria-hidden="true">♨</i> <span>热榜</span></button><button class="channel" data-channel="saved"><i class="channel-icon" aria-hidden="true">▱</i> <span>已收藏</span></button><div class="trending-block"><div class="trending-title">热门话题</div><ol class="trending-list"><li><button type="button" data-search-term="陈家世纪婚礼"><b>1</b><span>#陈家世纪婚礼#</span></button></li><li><button type="button" data-search-term="林曼曼"><b>2</b><span>#林曼曼抢红毯#</span></button></li><li><button type="button" data-search-term="全家福"><b>3</b><span>#全家福站位#</span></button></li><li><button type="button" data-search-term="马尔科"><b>4</b><span>#马尔科婚礼现场#</span></button></li></ol></div></aside><main><div id="feed-skeleton" class="feed-skeleton" hidden><div class="skeleton-card"><i></i><span></span><b></b><em></em></div><div class="skeleton-card"><i></i><span></span><b></b><em></em></div><div class="skeleton-card"><i></i><span></span><b></b><em></em></div></div><div id="post-grid" class="post-grid"></div></main><aside class="feed-right"><div class="side-title">正在发酵</div><ol class="hot-list"><li><button type="button" data-search-term="陈家世纪婚礼"><b>01</b> 陈家世纪婚礼</button></li><li><button type="button" data-search-term="林曼曼"><b>02</b> 林曼曼抢红毯</button></li><li><button type="button" data-search-term="陈梦雄"><b>03</b> 陈梦雄身价</button></li><li><button type="button" data-search-term="马尔科"><b>04</b> 马尔科婚礼现场</button></li><li><button type="button" data-search-term="全家福"><b>05</b> 全家福站位</button></li></ol><div class="side-title npc-title">活跃账号</div><button type="button" class="npc-row" data-search-term="瓜田观察员"><i>瓜</i><span>瓜田观察员<br><small>热帖搬运 / 126.8万粉</small></span></button><button type="button" class="npc-row" data-search-term="娱乐放大镜"><i>娱</i><span>娱乐放大镜<br><small>娱乐频道 / 84.2万粉</small></span></button></aside></div>
+        <div class="feed-bottom">
+          <div class="feed-next-guide" aria-hidden="true">
+            <div class="feed-guide-rail feed-guide-rail-left"><i>↓</i><i>↓</i><i>↓</i><i>↓</i><i>↓</i></div>
+            <div class="feed-guide-core"><span>继续调查</span><b>↓</b><small>向下滑动进入下一段</small></div>
+            <div class="feed-guide-rail feed-guide-rail-right"><i>↓</i><i>↓</i><i>↓</i><i>↓</i><i>↓</i></div>
+          </div>
+          <span id="read-progress" class="read-progress">已查看 0 / 6 条</span>
+          <button id="next-story" class="game-button" disabled><span class="next-story-mark" aria-hidden="true">a.</span><span>看完了，继续下一步</span><b aria-hidden="true">↗</b></button>
+        </div>
+        <div class="player-note">大喇叭公开信息流 · 本页面为剧情体验版</div>
+      </div>
+      <div class="story-screen character-select-screen" data-screen="characters">
+        <div class="case-select-panel">
+          <div class="case-select-scene" aria-hidden="true"><img src="assets/user-collage-background.jpg" alt=""></div>
+          <div class="case-select-vignette" aria-hidden="true"></div>
+          <div class="case-select-intro" hidden aria-live="polite">
+            <span class="case-intro-kicker">游戏提示 / GAME TIP</span>
+            <h1>爱非尔命案</h1>
+            <div class="case-intro-copy">
+              <p>三位关键调查对象，三段截然不同的经历。</p>
+              <p>你将分别进入他们的视角，重历命案发生前的故事。</p>
+              <p>每个人都有不能说的秘密，但真相只有一个。</p>
+            </div>
+            <button class="case-intro-continue" type="button" data-case-intro-continue>继续选择调查对象 ↗</button>
+            <span class="case-intro-mark">SELECT YOUR VIEW · 03 SUBJECTS</span>
+          </div>
+          <div class="case-select-frame" aria-hidden="true"><span>CAM 01 / LIVE FEED</span><i><b></b> REC</i></div>
+          <svg class="case-select-lines" viewBox="0 0 480 400" preserveAspectRatio="none" role="group" aria-label="调查关系网络">
+            <path class="case-network-stems" d="M96 48 V156 M240 48 V156 M384 48 V156"/><path class="case-network-logo-trace" stroke-dasharray="9 17" d="M62 344 L240 24 L418 344 M240 24 L240 116 M220 152 L220 253 L201 280 L201 344 M260 152 L260 253 L279 280 L279 344"/><path class="case-network-route-visible" d="M96 48 L240 48 L384 48"/><rect class="case-network-route-hit" x="86" y="38" width="308" height="20" rx="10"/><path class="case-network-route-visible" d="M96 48 L384 48"/>
+            <g class="case-network-node network-node-manman" data-network-node="manman" role="button" tabindex="0" aria-current="false" aria-label="切换到林曼曼视角" transform="translate(96 48)"><ellipse class="case-network-node-halo" cx="0" cy="0" rx="10" ry="10"/><ellipse class="case-network-node-core" cx="0" cy="0" rx="4" ry="4"/><text x="0" y="19" text-anchor="middle">林曼曼</text></g>
+            <g class="case-network-node network-node-marco" data-network-node="marco" role="button" tabindex="0" aria-current="false" aria-label="切换到马尔科视角" transform="translate(240 48)"><ellipse class="case-network-node-halo" cx="0" cy="0" rx="10" ry="10"/><ellipse class="case-network-node-core" cx="0" cy="0" rx="4" ry="4"/><text x="0" y="19" text-anchor="middle">马尔科</text></g>
+            <g class="case-network-node network-node-meiyun" data-network-node="meiyun" role="button" tabindex="0" aria-current="false" aria-label="切换到陈美云视角" transform="translate(384 48)"><ellipse class="case-network-node-halo" cx="0" cy="0" rx="10" ry="10"/><ellipse class="case-network-node-core" cx="0" cy="0" rx="4" ry="4"/><text x="0" y="19" text-anchor="middle">陈美云</text></g>
+          </svg>
+          <button class="case-network-route-control route-left" type="button" data-network-route aria-label="沿左侧关系线切换调查视角"></button><button class="case-network-route-control route-right" type="button" data-network-route aria-label="沿右侧关系线切换调查视角"></button>
+          <div class="case-select-locations" aria-hidden="true">
+            <img class="case-location case-location-1" src="assets/location-1-torn.png" alt=""><img class="case-location case-location-2" src="assets/location-2.jpg" alt=""><img class="case-location case-location-3" src="assets/location-3-torn.png" alt=""><img class="case-location case-location-4" src="assets/location-4.jpg" alt=""><img class="case-location case-location-5" src="assets/location-5-torn.png" alt=""><img class="case-location case-location-6" src="assets/location-6-torn.png" alt=""><img class="case-location case-location-7" src="assets/location-7-torn.png" alt=""><img class="case-location case-location-8" src="assets/location-8.jpg" alt=""><img class="case-location case-location-9" src="assets/location-9-torn.png" alt=""><img class="case-location case-location-10" src="assets/location-10.jpg" alt=""><img class="case-location case-location-11" src="assets/location-11.jpg" alt=""><img class="case-location case-location-12" src="assets/location-12.jpg" alt="">
+          </div>
+          <div class="case-select-head"><span>GAME TIP / SELECT SUBJECT</span><small>CASE FILE 01</small></div>
+          <div class="case-select-copy"><span data-case-status>当前视角 / CASE VIEW</span><strong data-case-focus-label>马尔科 · 赘婿翻身</strong><small>点击人物卡片进入对应短片</small></div>
+          <div class="case-select-instruction" role="status" aria-label="角色选择提示">
+            <span class="case-instruction-kicker">CASE ROUTE / 03 STORIES</span>
+            <strong>点击三张角色卡，逐一查看</strong>
+            <small>每张卡对应一条人物线 · 点击进入短片</small>
+            <div class="case-instruction-steps" aria-hidden="true"><i>01</i><b></b><i>02</i><b></b><i>03</i></div>
+          </div>
+          <div class="case-select-cards" aria-label="选择调查对象">
+            <button class="case-select-card case-card-meiyun" type="button" data-character-choice="meiyun" aria-label="选择陈美云，豪门捉奸"><span class="case-card-hint">点击查看 ↗</span><img src="assets/character-chen-meiyun-portrait-cutout.png" alt="陈美云人物照片"><span class="case-card-meta"><strong>陈美云</strong><small>THE HOST / 03</small><em>豪门捉奸 ↗</em></span></button>
+            <button class="case-select-card case-card-marco" type="button" data-character-choice="marco" aria-label="选择马尔科，赘婿翻身"><span class="case-card-hint">点击查看 ↗</span><img src="assets/character-chen-mengxiong-portrait-cutout.png" alt="马尔科人物照片"><span class="case-card-meta"><strong>马尔科</strong><small>PERSON 02</small><em>赘婿翻身 ↗</em></span></button>
+            <button class="case-select-card case-card-manman" type="button" data-character-choice="manman" aria-label="选择林曼曼，名媛上位"><span class="case-card-hint">点击查看 ↗</span><img src="assets/character-lin-manman-portrait-cutout.png" alt="林曼曼人物照片"><span class="case-card-meta"><strong>林曼曼</strong><small>THE WITNESS / 02</small><em>名媛上位 ↗</em></span></button>
+          </div>
+          <button class="case-select-switch" type="button" data-character-cycle aria-label="切换当前调查视角"><img src="assets/afaire-tower-watermark.png" alt="爱非尔酒店"><span data-case-cycle-label>切换视角</span><small data-case-cycle-subject>下一位：陈美云</small></button>
+          <div class="case-select-footer"><span>SELECT SUBJECT</span><strong>选择后开始播放人物混剪</strong><small>CAM 01 · PRIVATE LIVES</small></div>
+        </div>
+      </div>
+      <div class="story-screen" data-screen="story"><div class="story-wrap"><span class="story-kicker">PROLOGUE VIDEO / 01</span><h2 id="story-title" class="story-title">序章：入住之前</h2><div class="story-video-frame"><video id="story-video" controls playsinline preload="metadata"></video></div><div class="story-copy"><p id="story-copy">视频结束后，前往监控室确认一段被删掉的时间。</p><div class="story-actions"><button id="story-back-feed" class="game-button secondary">返回帖子</button><button id="go-monitor" class="game-button">查监控 ↗</button></div></div></div></div>
+    </div>
+    <div id="loading-gate" class="loading-gate" hidden aria-label="正在加载大喇叭序章" aria-live="polite">
+      <div class="loading-reference" aria-hidden="true"></div><div class="loading-scan" aria-hidden="true"></div>
+      <div class="loading-topline"><span>HÔTEL AFFAIR / ACCESS BRIDGE</span><b>SESSION 07 · SECURE</b></div>
+      <div class="loading-tapes" aria-hidden="true"><div class="loading-tape tape-one"><i>01</i><span></span><b>CASE FILE</b><em>▱ ▱ ▱</em></div><div class="loading-tape tape-two"><i>02</i><span></span><b>WEDDING SIGNAL</b><em>↟ ↟</em></div><div class="loading-tape tape-three"><i>03</i><span></span><b>HOTEL EVIDENCE</b><em>▰ ▱ ▰</em></div><div class="loading-tape tape-four"><i>04</i><span></span><b>PRIVATE LIVES</b><em>↟ ◼ ↟</em></div></div>
+      <div class="loading-card"><div class="loading-mark"><img src="assets/website-logo.png" alt="大喇叭网站标识"></div><span class="loading-kicker">大喇叭 / GOSSIP NETWORK</span><h2>正在接入现场</h2><p id="loading-status">锁定婚礼现场 · 建立安全连接</p><div class="loading-progress"><span id="loading-progress-bar"></span><i></i></div><div class="loading-meta"><strong id="loading-percent">00%</strong><span>LOADING CASE FILE</span><b id="loading-count">01 / 06</b></div></div>
+      <div class="loading-bottom"><span>每个人，都有不能说的秘密。</span><b id="loading-hint">请稍候，正在读取现场信号</b></div>
+    </div>
+    <div id="post-detail" class="post-detail" hidden>
+      <article class="post-detail-card" aria-label="帖子详情">
+        <header class="detail-header">
+          <button id="detail-back" class="detail-back" type="button" aria-label="返回">← <span>返回</span></button>
+          <strong>帖子详情</strong>
+        </header>
+        <div class="detail-author">
+          <i id="detail-author-avatar" aria-hidden="true">娱</i>
+          <span><strong id="detail-author-name">娱乐八卦周刊 <b class="verify-badge verify-gold">V</b></strong><small id="detail-author-meta">刚刚 · 大喇叭客户端</small></span>
+          <button class="detail-follow" type="button">关注</button>
+        </div>
+        <div class="detail-copy"><span id="detail-tag" class="post-tag"></span><h3 id="detail-title"></h3><p id="detail-body"></p></div>
+        <div class="detail-media-wrap"><div id="detail-media" class="detail-media"></div><button class="detail-expand" type="button" aria-label="查看大图">点击查看大图</button></div>
+        <div id="detail-social"></div>
+        <button id="close-detail" class="game-button detail-close-bottom">返回大喇叭</button>
+      </article>
+    </div>
+      <div id="detail-lightbox" class="detail-lightbox" hidden role="dialog" aria-modal="true" aria-label="大图预览">
+        <button id="detail-lightbox-close" class="detail-lightbox-close" type="button" aria-label="关闭大图">× <span>关闭</span></button>
+        <div class="detail-lightbox-stage"><img id="detail-lightbox-image" alt=""></div>
+      </div>
+    <div id="feed-notice" class="feed-notice" role="status"></div>
+    <div id="story-viewer" class="story-viewer" hidden><div class="story-viewer-top"><span id="story-counter">SLICE 01 / 06</span><span id="story-viewer-brand" class="story-viewer-brand">大喇叭 / 豪门婚礼</span><button id="close-story-viewer" aria-label="关闭切片播放器">×</button></div><div id="story-stage" class="story-stage"></div><div class="story-caption"><span id="story-scene"></span><h2 id="story-slice-title"></h2><p id="story-script"></p></div><div class="story-controls"><label>速度 <select id="story-speed"><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><span id="story-swipe-hint">视频结束后，上滑进入下一段</span></div></div>
+  </section>
+    <section id="interrogation-film" class="interrogation-film" role="dialog" aria-modal="true" aria-label="审讯剧情片段" tabindex="-1" hidden>
+      <video id="interrogation-video" src="assets/interrogation-v2.mp4?v=20261124-new" playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" aria-label="审讯，不可跳过"></video>
+      <div class="interrogation-hud"><span>爱非尔命案 / 审讯</span><small>剧情播放中 · 不可跳过</small></div>
+      <div class="interrogation-state" role="status"><span id="interrogation-status">正在载入审讯画面…</span><button id="interrogation-resume" type="button" hidden>继续播放</button></div>
+      <div class="interrogation-progress" aria-hidden="true"><i id="interrogation-progress-bar"></i></div>
+    </section>
+    <section id="family-archive" class="family-archive" aria-label="陈氏家族人物关系图谱" tabindex="-1" hidden>
+      <iframe id="family-archive-frame" src="family-chart/index.html?v=20261124-bridge-3" title="陈氏家族人物关系图" loading="eager"></iframe>
+      <button id="family-archive-sound" class="family-archive-sound" type="button" aria-pressed="false" aria-label="开启图谱音效"><span aria-hidden="true">♫</span> <span data-sound-label>音效已关闭</span></button>
+      <button id="family-archive-next" class="family-archive-next" type="button"><span>下一步</span><span aria-hidden="true">↗</span></button>
+      <p id="family-archive-status" class="family-archive-status" role="status" hidden></p>
+      <audio id="family-archive-audio" src="family-chart/assets/archive-ambience.wav" preload="auto" loop></audio>
+      <audio id="family-archive-turn" src="family-chart/assets/archive-turn.wav" preload="auto"></audio>
+    </section>
+    <section id="police-visit" class="police-visit" aria-label="警察来访视频" tabindex="-1" hidden>
+      <div class="police-visit-hud"><span>PART 02 / POLICE VISIT</span><b>强制观看 · 不可跳过</b></div>
+      <div class="police-visit-stage"><video id="police-visit-video" src="assets/police-visit-part-02-75fb686281e0.mov" playsinline preload="auto"></video><div class="police-visit-vignette" aria-hidden="true"></div><div class="police-visit-loading" id="police-visit-loading">正在接入现场画面…</div></div>
+      <div class="police-visit-progress" aria-hidden="true"><i id="police-visit-progress-bar"></i></div>
+    </section>
+  <section id="monitor-transition" class="monitor-transition" aria-label="正在开启监控设备" aria-live="polite" hidden>
+    <video id="monitor-transition-video" src="assets/monitor-opening-3d-sound.mp4?v=20261124-sound-1" playsinline preload="auto"></video>
+    <div class="monitor-transition-vignette" aria-hidden="true"></div>
+    <div class="monitor-transition-hud"><span>HÔTEL AFFAIR / MONITOR LINK</span><b><i></i>SECURE FEED OPENING</b></div>
+    <div class="monitor-transition-caption"><small>爱非尔酒店 · 监控室</small><strong>正在进入监控</strong><div id="monitor-link-progress" class="monitor-link-progress" role="progressbar" aria-label="监控接入进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div><div class="monitor-link-meta"><span>正在接入现场画面</span><output id="monitor-link-percent" aria-hidden="true">00%</output></div></div>
+  </section>
+  <section id="simulation-monitor" aria-label="模拟仿真监控" hidden><button id="sim-back" class="sim-back-icon" type="button" aria-label="返回上一级" title="点击返回" onclick="window.closeSimulationMonitor && window.closeSimulationMonitor()" onpointerup="window.closeSimulationMonitor && window.closeSimulationMonitor()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 8 12l6.5 7M8.5 12H20"/></svg><span class="sim-back-hint">点击返回</span></button><img class="sim-console-base" src="assets/monitor-console-bg.png" alt="监控设备外壳">
+    <div id="sim-evidence-viewer" class="sim-evidence-viewer" role="dialog" aria-modal="true" aria-label="查看证据图" hidden><div class="sim-evidence-sheet"><button id="sim-evidence-viewer-close" type="button" aria-label="关闭证据图">×</button><h2 id="sim-evidence-caption">证据图</h2><div class="sim-evidence-images"><figure><img id="sim-evidence-full" alt="完整监控证据图"><figcaption>完整监控画面</figcaption></figure><figure><img id="sim-evidence-zoom" alt="证据图人物局部"><figcaption>人物局部放大</figcaption></figure></div><button id="sim-evidence-download" type="button">保存证据并继续</button></div></div><div class="sim-topbar"><div class="sim-heading"><span>HÔTEL AFFAIR / 07</span><strong class="sim-task-cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="10" r="3"/><path d="M7 18c0-5 10-5 10 0"/></svg><span>回看录像<span class="sim-task-dot"> · </span>发现目标后暂停取证</span></strong></div><div class="sim-clock" id="sim-clock">00:00:00</div></div>
+    <div class="sim-body">
+      <div class="sim-feed-wrap"><div class="sim-feed" id="sim-feed" role="button" tabindex="0" aria-label="点击监控屏幕暂停或继续播放"><video id="sim-video" src="assets/sim-meiyun.mp4" playsinline preload="metadata" aria-label="陈美云监控视频"></video><div class="sim-crt-glass" aria-hidden="true"></div><div class="sim-interference" aria-hidden="true"></div><div class="sim-static" aria-hidden="true"></div><div class="sim-watermark" aria-label="监控时间戳"><span>CAM 03 / LIVE</span><strong id="sim-timestamp">2026.11.21 00:00:00</strong><small>REC • SIGNAL 03</small></div><div class="sim-click-hint" id="sim-click-hint" aria-hidden="true"><i></i><span id="sim-click-label">点击屏幕暂停</span><small>CLICK TO PAUSE</small></div><div class="sim-feed-shade"></div><div class="sim-corners" aria-hidden="true"></div>
+        <div id="sim-region-select" class="sim-region-select" hidden><div class="sim-region-title">人物取证 / SELECT SUBJECT</div><div id="sim-region-canvas" class="sim-region-canvas" tabindex="0" aria-label="拖动框选人物，松开保存；方向键移动选框，Shift加方向键调整大小，回车保存"><img id="sim-region-image" alt="监控取证画面" draggable="false"><div id="sim-region-box" class="sim-region-box" hidden></div></div><div class="sim-region-toolbar"><p id="sim-region-status" role="status" aria-live="polite">拖动选框，框住人物后搜索证据</p><button id="sim-region-cancel" type="button">返回</button><button id="sim-region-search" type="button" disabled>搜索证据</button></div></div>
+        <div class="sim-investigation-overlay" id="sim-investigation-overlay" hidden>
+          <div class="sim-investigation-header"><span class="sim-investigation-pulse"></span><small id="sim-investigation-tag">人物确认</small><b id="sim-investigation-status" role="status" aria-live="polite">待处理</b><em id="sim-investigation-timer" aria-label="剩余取证时间">00:14</em></div>
+          <strong id="sim-investigation-title">发现调查对象</strong>
+          <p id="sim-investigation-prompt"></p>
+          <div class="sim-evidence-capture"><div class="sim-evidence-guide" id="sim-evidence-guide" aria-label="框选人物操作示意"><i class="sim-guide-reticle" aria-hidden="true"></i><strong>框选人物</strong><small>拖动框住目标<br>松开即保存</small></div><img id="sim-evidence-image" alt="当前监控取证画面" hidden><span>等待框选人物</span></div>
+          <button class="sim-investigation-action" id="sim-investigation-action" type="button">截取并确认人物</button>
+        </div>
+        <div class="sim-dialogue" id="sim-dialogue" hidden>
+          <div class="sim-dialogue-channel"><span class="sim-dialogue-wave"><i></i><i></i><i></i><i></i><i></i></span><small>VOICE CHANNEL</small><b id="sim-dialogue-speaker">瘦警察</b><em id="sim-dialogue-count">1 / 2</em></div>
+          <div class="sim-dialogue-body"><div class="sim-dialogue-portrait"><img id="sim-dialogue-portrait" src="assets/monitor-speaker-slim.png" alt="瘦警察"></div><div class="sim-dialogue-copy"><p id="sim-dialogue-text"></p><button id="sim-dialogue-continue" type="button" disabled>播放中…</button></div></div>
+        </div>
+        <div class="sim-investigation-toast" id="sim-investigation-toast" role="status"></div>
+        <div class="sim-feed-hud"><span>CAM 03 / HOTEL AFFAIR</span><i><b></b><span id="sim-rec-label">LIVE</span></i></div><div class="sim-subject"><small>SUBJECT / CURRENT</small><strong id="sim-subject-name">陈美云</strong><span id="sim-subject-role">THE HOST / 03</span></div></div><div class="sim-timeline"><div class="timeline-label"><span>时间线</span><span id="sim-time-label">10:00 / 24:30</span></div><div class="timeline-track"><span id="sim-progress"></span><i id="sim-playhead"></i><div class="sim-cue-markers" id="sim-cue-markers" aria-hidden="true"></div><button class="timeline-hit" id="sim-seek" aria-label="拖动仿真时间线"></button></div><div class="timeline-ticks"><span>10:00</span><span>14:50</span><span>19:40</span><span>24:30</span></div></div></div>
+      <aside class="sim-characters"><div class="sim-aside-head"><span>调查对象</span><small>CASE FILE / 07</small></div><p>拖动时间线，在目标出现时暂停、取证并确认。</p><div class="sim-investigation-progress-label"><span>调查线索</span><b id="sim-investigation-count">0 / 6</b></div><div class="sim-investigation-progress"><i id="sim-investigation-progress"></i></div><p id="sim-next-guide" role="status" aria-live="polite" hidden></p><div class="character-list" role="listbox" aria-label="切换角色"><button class="character-switch active" data-character="meiyun" role="option" aria-selected="true"><img src="assets/character-chen-meiyun-portrait-cutout.png" alt=""><span><strong>陈美云</strong><small>THE HOST / 03</small><em data-investigation-status>未调查</em></span><i>01</i></button><button class="character-switch" data-character="marco" role="option" aria-selected="false"><img src="assets/character-chen-mengxiong-portrait-cutout.png" alt=""><span><strong>马尔科</strong><small>PERSON 02</small><em data-investigation-status>未调查</em></span><i>02</i></button><button class="character-switch" data-character="manman" role="option" aria-selected="false"><img src="assets/character-lin-manman-portrait-cutout.png" alt=""><span><strong>林曼曼</strong><small>THE WITNESS / 02</small><em data-investigation-status>未调查</em></span><i>03</i></button></div><section class="sim-evidence-archive"><h3>证据图</h3><div id="sim-evidence-gallery"><p>截取的证据图将保存在这里</p></div></section><div class="sim-signal"><small>SIGNAL</small><strong id="sim-signal-value">A / 荧光</strong><span>角色固定信号</span></div></aside>
+    </div>
+    <div class="sim-finale" id="sim-finale" hidden>
+      <div class="sim-finale-panel"><small>CASE REVIEW / EVIDENCE LOCKED</small><h2>三位调查对象，全部确认。</h2><p>他们都在昨晚进入过陈梦雄的房间。接下来，从他们各自的视角重历命案发生前的故事。</p><div class="sim-finale-grid" id="sim-finale-grid"></div><button class="sim-finale-enter" id="sim-finale-enter" type="button">继续观看审讯 <span>↗</span></button></div>
+    </div>
+    <div class="sim-footer"><span><b>MONITORING DECK</b> / HOTEL AFFAIR CONTROL</span><span>SESSION 07 · ARCHIVE PLAYBACK</span></div>
+  </section>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span>HÔTEL AFFAIR <span class="dialog-star">✳</span></span><small class="dialog-signal" aria-hidden="true">KEY / ACCESS</small><button id="close-dialog" class="close" aria-label="关闭弹窗">×</button></div><div id="dialog-content"></div><div class="dialog-signal-frame" aria-hidden="true"></div><div class="dialog-evidence" aria-hidden="true">AFFAIR<br>KEYCARD</div></dialog>
+  <section id="prologue" aria-label="序章封面预览" hidden><div class="prologue-art" aria-hidden="true"></div><div class="prologue-content"><span class="eyebrow">PROLOGUE <span>序章 · 封面预览</span></span><h2>欢迎入住<br><em>爱非尔酒店。</em></h2><p>婚礼、秘密，以及一场即将开始的游戏。</p><button id="back-menu" class="solid">返回主菜单 <span>↗</span></button></div><span class="prologue-caption">每个人，都有不能说的秘密。</span></section>
+</main><script src="evidence-images.js?v=1"></script><script src="app.js?v=family-bridge-1-guard-new-recordings-20261124-1-session-guide-2-fullscreen-fit-1"></script><script src="hotel-checkin.js?v=20261124-5"></script><script src="card-layout.js?v=1"></script><script src="card-finish.js?v=1"></script><script src="game-flow.js?v=family-bridge-1-red-carpet-20261124-manman-new-1-finance-new-1-video-expand-fix-family-nav-1"></script><script src="feed-motion.js?v=1"></script><script src="interrogation.js?v=2"></script><script src="family-bridge.js?v=20261124-audio-cover-4"></script></body></html>

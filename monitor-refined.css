@@ -1,0 +1,40 @@
+/* Restrained finish: one active signal, warm typography and tactile materials. */
+#simulation-monitor{--case-purple:#ad98bb;--case-green:#9fab8b;--case-coral:#c58b77}
+#simulation-monitor .character-switch{opacity:.72;gap:1cqw;padding:.65cqw 0;min-height:5.7cqw}
+#simulation-monitor .character-switch strong{color:#ded6c7;font:500 clamp(16px,1.3cqw,26px) "Songti SC",serif;letter-spacing:.13em;text-shadow:0 1px 2px #0006}
+#simulation-monitor .character-switch em{color:#9c9689;font:400 clamp(10px,.67cqw,14px) "PingFang SC",sans-serif;letter-spacing:.07em}
+#simulation-monitor .character-switch img{border:0;filter:saturate(.3) contrast(.95);width:3.35cqw;height:4.2cqw}
+#simulation-monitor .character-switch.active{opacity:1}
+#simulation-monitor .character-switch.active strong{color:#f0e5d2}
+#simulation-monitor .character-switch.active::after{content:'';width:4px;height:4px;border-radius:50%;background:var(--case-accent);top:1.5cqw;right:.35cqw;filter:none;box-shadow:none}
+#simulation-monitor .character-switch i{display:none}
+#simulation-monitor .sim-aside-head span{font-weight:500;font-size:clamp(16px,1.15cqw,23px);letter-spacing:.18em;color:#c7bcaa}
+#simulation-monitor .sim-aside-head::before{display:none}
+#simulation-monitor .sim-investigation-progress-label{padding-top:.3cqw;color:#8f897c;letter-spacing:.08em}
+#simulation-monitor .sim-investigation-progress-label b{font:italic clamp(12px,.85cqw,17px) Georgia,serif;color:#b8ad99}
+#simulation-monitor .sim-evidence-archive h3{font:500 clamp(12px,.8cqw,16px) "Songti SC",serif;color:#aba18f;letter-spacing:.15em}
+#simulation-monitor #sim-evidence-gallery>p{color:#79786b}
+#simulation-monitor .sim-heading .sim-task-cue{font:400 clamp(10px,.72cqw,15px)/1.5 "PingFang SC",sans-serif!important;letter-spacing:.13em;color:#c3b7a4;text-shadow:0 1px 1px #170703;animation:sim-refined-reminder 4s ease-in-out infinite;gap:.7cqw}
+#simulation-monitor .sim-task-cue svg{stroke:#baad97;stroke-width:1.1;width:1.15cqw;height:1.15cqw;min-width:14px;min-height:14px;filter:none}
+@keyframes sim-refined-reminder{0%,100%{opacity:.9}50%{opacity:.55}}
+#simulation-monitor #sim-progress{background:#a89e88;box-shadow:inset 0 1px 0 #e4d8c833}
+#simulation-monitor #sim-playhead{width:4px;min-width:4px;height:11px;min-height:11px;border:0;border-radius:1px;background:#dbd1bb;box-shadow:0 1px 3px #000b;clip-path:none}
+#simulation-monitor #sim-playhead::after{display:none}
+#simulation-monitor .timeline-label{color:#bbb29f;font-size:clamp(11px,.76cqw,16px);letter-spacing:.08em}
+#simulation-monitor .timeline-ticks{color:#827e70}
+#simulation-monitor .sim-clock{color:#a69d8b;font-size:clamp(11px,.75cqw,15px)}
+#simulation-monitor #sim-investigation-tag,#simulation-monitor .sim-region-title{color:#e2d1b7;box-shadow:none;filter:drop-shadow(0 2px 2px #0006);font-weight:500;letter-spacing:.12em}
+#simulation-monitor #sim-investigation-title{font-weight:500;font-size:clamp(21px,1.7cqw,34px);letter-spacing:.12em;color:#eadfc9}
+#simulation-monitor #sim-investigation-prompt{font-size:clamp(14px,.95cqw,19px);line-height:1.85;color:#c2c4ad;letter-spacing:.055em}
+#simulation-monitor #sim-investigation-status{color:#aaa98e;font-size:clamp(10px,.7cqw,14px)}
+#simulation-monitor #sim-investigation-timer{font-size:clamp(15px,1.05cqw,21px);color:#c1b599}
+#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-region-search:not(:disabled){color:#ead5b9;font-weight:500;letter-spacing:.12em;font-size:clamp(14px,.96cqw,20px);box-shadow:inset 0 1px 0 #dfb89333,inset 0 -2px 1px #2c07135c;filter:drop-shadow(0 2px 2px #0006)}
+#simulation-monitor .sim-guide-reticle{filter:drop-shadow(0 1px 1px #370511)}
+#simulation-monitor .sim-evidence-capture{transform:rotate(2deg);filter:drop-shadow(.2cqw .4cqw .3cqw #0007);padding:.3cqw .3cqw .5cqw;background:#bfb69b}
+#simulation-monitor .sim-evidence-guide strong{font-weight:500;font-size:clamp(14px,1cqw,20px);letter-spacing:.12em}
+#simulation-monitor .sim-evidence-guide small{font-size:clamp(10px,.67cqw,14px);color:#d5bfa1}
+#simulation-monitor .sim-investigation-overlay{filter:drop-shadow(0 2px 0 #140c0c) drop-shadow(.2cqw .6cqw .5cqw #0009)}
+#simulation-monitor .sim-investigation-overlay::after{background-image:linear-gradient(135deg,#73866b19,transparent 40%,#0005),url('assets/task-fabric-green-detail.png')}
+#simulation-monitor .sim-region-select{background-image:linear-gradient(135deg,#73866b14,transparent 40%,#0005),url('assets/task-fabric-green-detail.png')}
+.stage.reduce-motion #simulation-monitor .sim-heading .sim-task-cue{animation:none}
+@media(prefers-reduced-motion:reduce){#simulation-monitor .sim-heading .sim-task-cue{animation:none}}

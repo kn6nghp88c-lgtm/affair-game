@@ -1,0 +1,181 @@
+.stage { --signal-ink: #d5ed59; --signal-step: 0; }
+.stage.night { --signal-ink: #cbb5ef; --signal-step: 1; }
+.stage.orange { --signal-ink: #ff9a70; --signal-step: 2; }
+
+/* Inspect one person while the surrounding evidence recedes. */
+.stage:not(:has(dialog[open])):has(.figure-card:is(:hover,:focus-visible)) {
+  --background-opacity: .48;
+  --thread-opacity: .12;
+  --location-opacity: .2;
+  --other-card-opacity: .35;
+  --other-card-brightness: .7;
+  --board-opacity: .72;
+}
+.scene { opacity: var(--background-opacity,1); transition: opacity .55s ease; }
+.tracking-frame { opacity: var(--board-opacity,1); transition: opacity .55s ease; }
+.relationship-lines { opacity: var(--thread-opacity,1); transition: opacity .45s ease; }
+.figure-strip .location-photo { opacity: var(--location-opacity,1); transition: transform .25s, filter .25s, box-shadow .25s, opacity .45s ease; }
+.cards-ready .figure-card {
+  opacity: var(--other-card-opacity,1);
+  transition: left 1.65s cubic-bezier(.22,.65,.25,1), top 1.65s cubic-bezier(.22,.65,.25,1),
+    transform 1.65s cubic-bezier(.22,.65,.25,1), filter .4s, box-shadow .4s, opacity .45s;
+}
+.figure-strip .figure-card:not(:hover):not(:focus-visible) { filter: brightness(var(--other-card-brightness,1)); }
+.figure-strip .figure-card:is(:hover,:focus-visible) {
+  opacity: 1; filter: brightness(1.13);
+  outline: 1px solid var(--signal-ink); outline-offset: 3px;
+  box-shadow: .3cqw .6cqw 1.2cqw #000b, 0 0 1.3cqw color-mix(in srgb,var(--signal-ink) 18%,transparent);
+}
+
+/* Three detents and a sliding metal cap, like a small camera control. */
+.palette-control { position: absolute; left: 50%; transform: translateX(-50%); gap: .8cqw; }
+.palette-control > span:first-child { font-size: clamp(9px,.65cqw,13px); }
+#palette {
+  position: relative; display: grid; grid-template-columns: repeat(3,1fr);
+  width: 15cqw; min-width: 150px; height: 2.7cqw; min-height: 27px;
+  padding: 3px; border: 1px solid #b8b99a70; border-radius: 5px;
+  background: linear-gradient(#090e11,#24272a);
+  box-shadow: inset 0 2px 4px #000a, 0 1px 0 #ddd8ba30;
+}
+.signal-thumb {
+  position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px)/3);
+  border-radius: 2px; pointer-events: none;
+  transform: translateX(calc(var(--signal-step) * 100%));
+  transition: transform .5s cubic-bezier(.22,.75,.25,1), background .4s;
+  background: linear-gradient(110deg,color-mix(in srgb,var(--signal-ink) 62%,#eee4cc),var(--signal-ink));
+  box-shadow: inset 0 1px 0 #ffffee80, 0 1px 4px #000b;
+}
+.stage .palette-control #palette button {
+  z-index: 1; position: relative; display: flex; justify-content: center; gap: .3cqw;
+  min-width: 0; border: 0; padding: 0; border-radius: 2px;
+  background: none; color: #a8aaa1; font: clamp(9px,.64cqw,13px) / 1 var(--font);
+  letter-spacing: .03cqw; transition: color .3s;
+}
+.stage .palette-control #palette button[aria-checked="true"] { color: #1a2119; font-weight: 700; }
+.stage .palette-control #palette button:hover { color: #f1ecd9; background: #ffffff0c; }
+.stage .palette-control #palette button[aria-checked="true"]:hover { color: #1a2119; }
+.signal-index { font: .85em monospace; opacity: .65; }
+
+/* A quiet camera watermark; the full phrase is exposed once to assistive tech. */
+.monitor-watermark { position: absolute; right: 3cqw; top: 50%; transform: translateY(-50%); width: 12em; color: #e2dfcc; pointer-events: none; }
+.monitor-watermark small { display: block; color: var(--signal-ink); font: clamp(8px,.55cqw,12px) monospace; letter-spacing: .1cqw; margin-bottom: .35cqw; opacity: .7; }
+.welcome-line {
+  display: block; width: 11em; overflow: hidden; white-space: nowrap;
+  border-right: 1px solid var(--signal-ink);
+  font: clamp(10px,.78cqw,16px) / 1.5 var(--font); letter-spacing: 0;
+  text-shadow: 0 1px 2px #000;
+  animation: welcome-type 16s steps(11,end) infinite, welcome-cursor 1.3s steps(2,end) infinite;
+}
+@keyframes welcome-type { 0%,8% { width: 0; } 40%,100% { width: 11em; } }
+@keyframes welcome-cursor { 50% { border-color: transparent; } }
+.tracking-frame > .recording { display: flex; align-items: center; gap: .45cqw; animation: none; color: #ee8790; }
+.rec-dot { width: .42cqw; height: .42cqw; min-width: 4px; min-height: 4px; border-radius: 50%; background: #ff4c61; animation: rec-lamp 4.8s ease-in-out infinite; }
+@keyframes rec-lamp {
+  0%,100% { opacity: .3; box-shadow: 0 0 1px #ff3f5540; scale: .86; }
+  50% { opacity: 1; box-shadow: 0 0 .6cqw #ff3f5590; scale: 1; }
+}
+.stage.reduce-motion .welcome-line { width: 11em; border-color: transparent; }
+@media(prefers-reduced-motion:reduce) { .welcome-line { width: 11em; border-color: transparent; } }
+@media(max-aspect-ratio:1/1) {
+  .stage { min-height: max(100svh,293cqw); }
+  .scene { opacity: var(--background-opacity,.75); }
+  .stage footer { height: 24cqw; align-items: flex-start; padding-top: 5cqw; }
+  .monitor-watermark { top: auto; bottom: 2cqw; right: 5cqw; width: 55cqw; transform: none; text-align: right; }
+  .monitor-watermark small { display: none; }
+  .monitor-watermark .welcome-line { margin-left: auto; }
+  .monitor-watermark small { font-size: 1.6cqw; margin-bottom: 1cqw; }
+  .welcome-line { font-size: 2.3cqw; }
+  .palette-control { left: auto; right: 5cqw; top: 3cqw; transform: none; gap: 2cqw; }
+  #palette { width: 40cqw; min-width: 135px; height: 9cqw; }
+  .stage .palette-control #palette button { font-size: 2.4cqw; gap: .8cqw; }
+  .rec-dot { width: 1cqw; height: 1cqw; }
+}
+
+/* A raised, ribbed thumbpiece runs inside a recessed three-stop metal housing. */
+#palette {
+  height: 3cqw; min-height: 30px;
+  border: 1px solid #b7b49b;
+  border-radius: 6px;
+  background:
+    linear-gradient(90deg,#0007,transparent 12%,transparent 88%,#0007),
+    repeating-linear-gradient(0deg,#25282b 0 1px,#292c2f 1px 3px);
+  box-shadow: 0 2px 0 #06090a, 0 3px 3px #0008,
+    inset 0 2px 3px #000e, inset 0 -1px 0 #d7d3b94d, 0 -1px 0 #fff0ca25;
+}
+.signal-thumb {
+  top: 2px; bottom: 4px;
+  border: 1px solid #dcd5b9;
+  border-bottom-color: #8d815e;
+  border-right-color: #a79e7b;
+  border-radius: 3px;
+  background:
+    linear-gradient(100deg,#ffffff40,transparent 35%,#00000012),
+    linear-gradient(0deg,color-mix(in srgb,var(--signal-ink) 48%,#a59b77) 0%,
+      color-mix(in srgb,var(--signal-ink) 55%,#e0dac1) 22%,
+      color-mix(in srgb,var(--signal-ink) 38%,#e9e3cd) 78%,#fff3d3 100%);
+  box-shadow: inset 0 1px 0 #fffceaa0, inset 1px 0 0 #fffce850,
+    0 2px 0 #71684e, 0 3px 0 #151a15, 0 4px 4px #000a;
+  transition: transform .5s cubic-bezier(.22,.75,.25,1), background .4s, top .12s, bottom .12s, box-shadow .12s;
+}
+.signal-thumb::before {
+  content: ''; position: absolute; inset: 1px; border-radius: 2px; pointer-events: none;
+  background: repeating-linear-gradient(90deg,#fff8df0a 0 1px,#00000009 1px 2px,transparent 2px 4px);
+}
+.signal-thumb::after {
+  content: ''; position: absolute; left: 4px; top: 4px; bottom: 4px; width: 4px;
+  border-radius: 1px; pointer-events: none;
+  background: repeating-linear-gradient(0deg,#333b244f 0 1px,#fffbe270 1px 2px,transparent 2px 4px);
+  box-shadow: inset 1px 0 0 #0002;
+}
+.stage .palette-control #palette button { padding-left: 5px; text-shadow: 0 1px 0 #0008; }
+.stage .palette-control #palette button[aria-checked="true"] { text-shadow: 0 1px 0 #fff6d67a; }
+#palette:has(button:active) .signal-thumb {
+  top: 4px; bottom: 2px;
+  box-shadow: inset 0 1px 2px #28291050, 0 1px 0 #141811;
+}
+.stage .palette-control #palette button:active { translate: 0 1px; }
+#palette:focus-within { outline: 1px solid var(--signal-ink); outline-offset: 3px; }
+.stage .palette-control #palette button:focus-visible { outline: 1px dashed #f5edcf99; outline-offset: -3px; }
+@media(max-aspect-ratio:1/1) { #palette { height: 9cqw; } }
+
+/* Small receiver lamps invite a signal change without competing with the title. */
+.palette-control > span:first-child{display:flex;align-items:center;gap:.5cqw;white-space:nowrap}
+.palette-control > span:first-child::before{
+  content:"";width:clamp(4px,.38cqw,7px);height:clamp(4px,.38cqw,7px);
+  flex:none;border-radius:50%;background:var(--signal-ink);
+  box-shadow:0 0 5px var(--signal-ink),0 0 11px color-mix(in srgb,var(--signal-ink) 35%,transparent);
+  animation:receiver-lamp 3.8s ease-in-out infinite;
+}
+.stage .palette-control #palette button{--lamp:#c8ed4b;gap:clamp(2px,.25cqw,5px)}
+.stage .palette-control #palette button[data-signal="1"]{--lamp:#c6b8ee;--lamp-delay:-2s}
+.stage .palette-control #palette button[data-signal="2"]{--lamp:#ff925a;--lamp-delay:-4s}
+.stage .palette-control #palette button::before{
+  content:"";width:clamp(3px,.28cqw,5px);height:clamp(3px,.28cqw,5px);
+  flex:none;border-radius:50%;background:var(--lamp);opacity:.38;
+  box-shadow:0 0 2px var(--lamp);
+}
+.stage .palette-control #palette button[aria-checked="false"]::before{
+  animation:signal-invitation 6s ease-in-out var(--lamp-delay,0s) infinite;
+}
+.stage .palette-control #palette button[aria-checked="true"]::before{
+  background:#26301e;opacity:.85;box-shadow:0 1px 0 #fff8;
+}
+.stage .palette-control #palette button:hover::before,
+.stage .palette-control #palette button:focus-visible::before{
+  animation:none;opacity:1;box-shadow:0 0 4px var(--lamp),0 0 8px var(--lamp);
+}
+@keyframes receiver-lamp{
+  0%,100%{opacity:.4;filter:brightness(.7)}
+  45%,55%{opacity:1;filter:brightness(1.15)}
+}
+@keyframes signal-invitation{
+  0%,32%,100%{opacity:.32;box-shadow:0 0 1px var(--lamp)}
+  14%,19%{opacity:1;box-shadow:0 0 4px var(--lamp),0 0 9px color-mix(in srgb,var(--lamp) 65%,transparent)}
+}
+.stage.reduce-motion .palette-control > span:first-child::before,
+.stage.reduce-motion .palette-control #palette button::before{animation:none}
+@media(prefers-reduced-motion:reduce){
+  .palette-control > span:first-child::before,
+  .stage .palette-control #palette button::before{animation:none}
+}
+@media(max-aspect-ratio:1/1){.palette-control > span:first-child{display:none}}

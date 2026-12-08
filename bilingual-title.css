@@ -1,0 +1,64 @@
+/* Chinese title is the monitored subject; English becomes a small signature. */
+.title-block { top: 9cqw; min-height: 20cqw; width: 42cqw; }
+.title-monitor {
+  position: relative; width: 40cqw; height: 16.8cqw;
+  border: 1px solid #c8ed4b70;
+  background: #07100ee0;
+  box-shadow: inset 0 0 1.4cqw #0009, 0 .3cqw 1cqw #0005;
+  color: #c8ed4b;
+  --title-tone: grayscale(1) sepia(1) saturate(1.8) hue-rotate(28deg);
+}
+.title-monitor::before {
+  content: ''; position: absolute; inset: -.25cqw; z-index: 3; pointer-events: none;
+  border: 2px solid currentColor;
+  clip-path: polygon(0 0,7% 0,7% 1.5%,.6% 1.5%,.6% 15%,0 15%,0 0,100% 0,100% 15%,99.4% 15%,99.4% 1.5%,93% 1.5%,93% 0,100% 0,100% 100%,93% 100%,93% 98.5%,99.4% 98.5%,99.4% 85%,100% 85%,100% 100%,0 100%,0 85%,.6% 85%,.6% 98.5%,7% 98.5%,7% 100%,0 100%);
+}
+.title-monitor::after {
+  content: ''; position: absolute; inset: 1cqw .35cqw .7cqw; pointer-events: none; z-index: 2;
+  background: repeating-linear-gradient(0deg,#04100b55 0,#04100b55 1px,transparent 1px,transparent 3px);
+  opacity: .6;
+}
+.title-collage {
+  left: .45cqw; top: 1cqw; width: 39cqw; height: 15cqw; z-index: 1;
+  background: url('assets/title-chinese-banner.png') center / 100% 100% no-repeat;
+  opacity: 1; mix-blend-mode: normal; filter: var(--title-tone);
+  transform: none; clip-path: none;
+  animation: monitored-title 8s ease-in-out infinite;
+}
+@keyframes monitored-title {
+  0%,100% { translate: 0 0; opacity: .94; }
+  48% { translate: 0 -1.5px; opacity: 1; }
+  89%,94% { translate: 0 0; }
+  90%,92% { translate: 1.5px 0; }
+}
+.title-monitor-hud {
+  position: absolute; left: .6cqw; right: .6cqw; top: .25cqw; z-index: 4;
+  display: flex; justify-content: space-between; font: .52cqw monospace; letter-spacing: .1cqw;
+}
+.title-monitor-hud i { color: #f96d78; font-style: normal; animation: recording-breathe 3.8s ease-in-out infinite; }
+.title-monitor-id { position: absolute; right: .5cqw; bottom: .15cqw; z-index: 4; font: .42cqw monospace; letter-spacing: .1cqw; }
+.night .title-monitor { color: #d4bfff; border-color: #d4bfff70; --title-tone: grayscale(1) sepia(1) saturate(1.6) hue-rotate(205deg); }
+.orange .title-monitor { color: #ffa37b; border-color: #ffa37b70; --title-tone: grayscale(1) sepia(1) saturate(2.4) hue-rotate(330deg); }
+.title-block h1 { position: absolute; left: 1cqw; top: 17.8cqw; width: 11cqw; }
+.crt-logo { display: block; width: 11cqw; }
+.title-block h1::after { background-image: url('assets/logo-title.svg'); }
+.title-block .subtitle { position: absolute; top: 18.9cqw; left: 13.3cqw; margin: 0; font-size: .7cqw; letter-spacing: .11cqw; }
+.title-block .subtitle i { width: 1.4cqw; }
+.menu { top: 30.3cqw; gap: .52cqw; }
+.menu .card-slot .menu-item { min-height: 3.7cqw; }
+@media(max-aspect-ratio:1/1) {
+  .title-block { top: 28cqw; width: 90cqw; min-height: 46cqw; }
+  .title-monitor { width: 88cqw; height: 37cqw; }
+  .title-collage { left: 1cqw; top: 2.5cqw; width: 86cqw; height: 33cqw; }
+  .title-monitor::after { inset: 2.5cqw 1cqw 1.7cqw; }
+  .title-monitor-hud { left: 1.5cqw; right: 1.5cqw; top: .6cqw; font-size: 1.3cqw; letter-spacing: .2cqw; }
+  .title-monitor-id { font-size: 1cqw; bottom: .5cqw; right: 1cqw; }
+  .title-block h1 { left: 2cqw; top: 40cqw; width: 25cqw; }
+  .crt-logo { width: 25cqw; }
+  .title-block .subtitle { left: 30cqw; top: 42.5cqw; font-size: 1.8cqw; letter-spacing: .1cqw; gap: 2cqw; }
+  .menu { top: 84cqw; gap: 3cqw; }
+  .menu .card-slot .menu-item { min-height: 13.7cqw; }
+  .tracking-frame { top: 172cqw; }
+  .figure-strip { top: 181cqw; }
+  .stage { min-height: max(100svh, 285cqw); }
+}

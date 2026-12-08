@@ -1,0 +1,50 @@
+/* Final signal-aware menu palette. Loaded after all component skins. */
+.stage:not(.night):not(.orange){--start-accent:#efff32;--sub-1:#78956b;--sub-2:#a58f56;--sub-3:#a85168;}
+.stage.night{--start-accent:#d8b9ff;--sub-1:#7767a7;--sub-2:#9b7cad;--sub-3:#a6538b;}
+.stage.orange{--start-accent:#ffd47a;--sub-1:#a66b50;--sub-2:#b38b4e;--sub-3:#a95252;}
+.menu .card-slot:first-child .menu-item{background:linear-gradient(108deg,var(--start-accent),color-mix(in srgb,var(--start-accent) 78%,#000 22%)) !important;}
+.stage:not(.night):not(.orange) .menu .card-slot:first-child .menu-item{color:#10170b !important;box-shadow:inset 0 1px 0 #ffffffb8,.24cqw .38cqw .45cqw #000b,0 0 1.1cqw #d8f238b8 !important;}
+.stage.night .menu .card-slot:first-child .menu-item{color:#1a1028 !important;box-shadow:inset 0 1px 0 #fff5ffb8,.24cqw .38cqw .45cqw #000b,0 0 1.1cqw #b493ffc2 !important;}
+.stage.orange .menu .card-slot:first-child .menu-item{color:#27120c !important;box-shadow:inset 0 1px 0 #fff4d0b8,.24cqw .38cqw .45cqw #000b,0 0 1.1cqw #ff925ab8 !important;}
+.menu .card-slot:nth-child(3) .menu-item{background:linear-gradient(108deg,var(--sub-1),color-mix(in srgb,var(--sub-1) 88%,#fff 12%)) !important;color:#fff8ea !important;}
+.menu .card-slot:nth-child(4) .menu-item{background:linear-gradient(108deg,var(--sub-2),color-mix(in srgb,var(--sub-2) 88%,#fff 12%)) !important;color:#fff8ea !important;}
+.menu .card-slot:nth-child(5) .menu-item{background:linear-gradient(108deg,var(--sub-3),color-mix(in srgb,var(--sub-3) 88%,#fff 12%)) !important;color:#fff4eb !important;}
+.menu .card-slot:nth-child(3) .menu-item .number,.menu .card-slot:nth-child(4) .menu-item .number,.menu .card-slot:nth-child(5) .menu-item .number{color:#f8e7cc !important;}
+.menu .card-slot:nth-child(3) .menu-item:hover:not(:disabled),.menu .card-slot:nth-child(3) .menu-item:focus-visible,.menu .card-slot:nth-child(4) .menu-item:hover:not(:disabled),.menu .card-slot:nth-child(4) .menu-item:focus-visible,.menu .card-slot:nth-child(5) .menu-item:hover:not(:disabled),.menu .card-slot:nth-child(5) .menu-item:focus-visible{filter:brightness(1.16) saturate(1.08) !important;}
+.menu .card-slot:nth-child(2) .menu-item:disabled{background:linear-gradient(108deg,#29352e,#38463c) !important;color:#9da99b !important;filter:saturate(.55) !important;}
+
+/* 次级入口第二次提亮：确保底色与文字都有足够对比。 */
+.stage:not(.night):not(.orange){--sub-1:#9fc477;--sub-2:#d7b95b;--sub-3:#d45b7d;}
+.stage.night{--sub-1:#ad94e4;--sub-2:#c496d9;--sub-3:#d45da0;}
+.stage.orange{--sub-1:#d99168;--sub-2:#e0b15b;--sub-3:#d56868;}
+.menu .card-slot:nth-child(3) .menu-item,.menu .card-slot:nth-child(4) .menu-item{color:#121a10 !important;text-shadow:none !important;}
+.menu .card-slot:nth-child(5) .menu-item{color:#fff7ef !important;text-shadow:0 .06cqw #4b1524 !important;}
+.menu .card-slot:nth-child(3) .menu-item .number,.menu .card-slot:nth-child(4) .menu-item .number{color:#26351b !important;}
+.menu .card-slot:nth-child(5) .menu-item .number{color:#ffe7dc !important;}
+
+/* 全部房卡统一深墨字，避免彩色底上的浅字失焦。 */
+.menu .card-slot:nth-child(3) .menu-item,.menu .card-slot:nth-child(4) .menu-item,.menu .card-slot:nth-child(5) .menu-item{color:#121a10 !important;text-shadow:none !important;}
+.menu .card-slot:nth-child(3) .menu-item .number,.menu .card-slot:nth-child(4) .menu-item .number,.menu .card-slot:nth-child(5) .menu-item .number{color:#26351b !important;}
+.menu .card-slot:nth-child(2) .menu-item:disabled{color:#26351f !important;text-shadow:none !important;}
+
+/* 新增场景线索：走廊、安保室、婚礼签到区作为照片墙的第二层贴片。 */
+.location-10,.location-11,.location-12{z-index:1;width:9.2cqw;}
+.location-10{left:29.2cqw;right:auto;top:4.6cqw;transform:rotate(-6deg);}
+.location-11{left:13.2cqw;right:auto;top:27.2cqw;transform:rotate(7deg);}
+.location-12{left:29.4cqw;right:auto;top:28.3cqw;transform:rotate(-8deg);}
+.location-10 img,.location-11 img,.location-12 img{height:5cqw;filter:saturate(.92) contrast(1.06);}
+.location-10:before{left:62%;transform:rotate(-12deg);}
+.location-11:before{left:18%;transform:rotate(8deg);}
+.location-12:before{left:44%;transform:rotate(-4deg);}
+@media(max-aspect-ratio:1/1){.location-10,.location-11,.location-12{width:19cqw;}.location-10{left:39cqw;right:auto;top:4cqw;transform:rotate(-7deg);}.location-11{left:4cqw;right:auto;top:52cqw;transform:rotate(8deg);}.location-12{right:4cqw;left:auto;top:53cqw;transform:rotate(-8deg);}.location-10 img,.location-11 img,.location-12 img{height:10.5cqw;}}
+
+/* 角色弹窗使用与人物档案一致的完整头肩档案照。 */
+.figure-dialog-card{width:13.5cqw;margin:-.35cqw auto 1.5cqw;padding:.45cqw .45cqw .6cqw;background:#e9e1cf;border:1px solid #bba875;box-shadow:.35cqw .45cqw 0 #0008;transform:rotate(-1.2deg);}
+.figure-dialog-card img{display:block;width:100%;height:19cqw;object-fit:cover;object-position:center top;filter:saturate(.82) contrast(1.06);}
+.figure-dialog-card span{display:block;margin-top:.45cqw;color:#27321f;font:500 .43cqw/1 monospace;letter-spacing:.1cqw;text-align:left;}
+.figure-dialog .eyebrow{margin-top:.3cqw;}
+@media(max-aspect-ratio:1/1){.figure-dialog-card{width:42cqw;margin:-1cqw auto 5cqw;padding:1.4cqw 1.4cqw 1.8cqw;box-shadow:.8cqw 1cqw 0 #0008}.figure-dialog-card img{height:57cqw}.figure-dialog-card span{margin-top:1.2cqw;font-size:1.4cqw;}.figure-dialog .eyebrow{margin-top:1cqw;}}
+
+/* 角色档案说明保持单行，避免中文句子在弹窗里断成两排。 */
+.figure-dialog .dialog-copy{max-width:none;width:100%;white-space:nowrap;font-size:.72cqw;letter-spacing:.01cqw;line-height:1.7;}
+@media(max-aspect-ratio:1/1){.figure-dialog .dialog-copy{font-size:2.55cqw;white-space:nowrap;letter-spacing:0;}}

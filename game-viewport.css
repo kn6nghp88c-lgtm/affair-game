@@ -1,0 +1,66 @@
+/* One 16:9 coordinate system for the artwork, controls and game overlays.
+   The fullscreen host is <html>; the game canvas never becomes the fullscreen
+   element, which browsers would force to the display's (possibly 16:10) ratio. */
+html{background:#080706}
+html:fullscreen,html:-webkit-full-screen{background:#080706}
+body{background:#080706}
+@media(min-aspect-ratio:1001/1000){
+  body{min-height:100dvh;display:grid;place-items:center}
+  .stage{
+    flex:none;
+    width:min(100vw,177.7777778vh);
+    height:min(100vh,56.25vw);
+    width:min(100dvw,177.7777778dvh);
+    height:min(100dvh,56.25dvw);
+    min-height:0;
+    max-height:none;
+    aspect-ratio:16/9;
+    margin:0;
+    align-self:center;
+    justify-self:center;
+  }
+}
+/* Keep the chassis and its percentage anchors on exactly the same surface. */
+#simulation-monitor .sim-console-base{object-fit:fill}
+#simulation-monitor .sim-feed{overflow:clip}
+#simulation-monitor .sim-feed-wrap{position:static;width:auto;height:auto;min-height:0}
+#simulation-monitor .sim-body{inset:0;height:auto;padding:0;display:block}
+@media(min-aspect-ratio:1001/1000){
+  #simulation-monitor .sim-feed{left:15.73%;top:12.75%;width:54.88%;height:53.43%}
+  #simulation-monitor .sim-characters{left:auto;right:6.5%;top:12.75%;width:21%;height:56.5%}
+  #simulation-monitor .sim-timeline{left:26.8%;top:79.2%;width:45.2%}
+  #simulation-monitor .sim-controls{left:26.8%;top:86.8%;width:45.2%}
+  #simulation-monitor .sim-topbar{left:5.7%;right:5.8%;top:5.3%;height:6%}
+}
+/* The guide must not stretch the title and paragraph tracks into a large card. */
+#simulation-monitor .sim-investigation-overlay{
+  grid-template-columns:minmax(0,1fr) 8cqw;
+  grid-template-rows:auto auto auto auto;
+  align-items:start;
+  align-content:start;
+  gap:.45cqw 1.25cqw;
+  height:auto;
+  min-height:0;
+  padding:1.2cqw 1.65cqw 1.35cqw;
+}
+#simulation-monitor .sim-investigation-header{grid-column:1/-1;grid-row:1;min-height:0}
+#simulation-monitor #sim-investigation-title{grid-column:1;grid-row:2;font-size:clamp(18px,1.55cqw,31px);padding:0;margin:0;line-height:1.4}
+#simulation-monitor #sim-investigation-prompt{grid-column:1;grid-row:3;max-width:none;min-width:0;margin:0;font-size:clamp(12px,.9cqw,18px);line-height:1.65}
+#simulation-monitor .sim-investigation-action{grid-column:1;grid-row:4;align-self:end;margin:.3cqw 0 0;padding:.55cqw 1cqw .65cqw;font-size:clamp(12px,.9cqw,18px)}
+#simulation-monitor .sim-evidence-capture{
+  grid-column:2;grid-row:2/5;
+  align-self:center;
+  width:8cqw;height:9cqw;min-width:0;min-height:0;
+  aspect-ratio:auto;
+}
+#simulation-monitor .sim-evidence-guide{gap:.3cqw;padding:.45cqw;inset:.3cqw .3cqw .6cqw}
+#simulation-monitor .sim-guide-reticle{width:2.5cqw;height:2.5cqw;min-width:20px;min-height:20px}
+#simulation-monitor .sim-evidence-guide strong{font-size:clamp(12px,.85cqw,17px)}
+#simulation-monitor .sim-evidence-guide small{font-size:clamp(9px,.6cqw,12px);line-height:1.5}
+/* Avoid a duplicate caption sitting on top of the instruction illustration. */
+#simulation-monitor .sim-evidence-capture:has(.sim-evidence-guide:not([hidden]))>span{display:none}
+@media(max-aspect-ratio:1/1){
+  #simulation-monitor .sim-investigation-overlay{grid-template-columns:minmax(0,1fr) 19cqw;padding:2.5cqw;gap:1cqw 2cqw}
+  #simulation-monitor .sim-evidence-capture{width:19cqw;height:23cqw}
+  #simulation-monitor .sim-guide-reticle{width:6cqw;height:6cqw}
+}

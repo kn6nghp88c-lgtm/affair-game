@@ -1,0 +1,79 @@
+/* A thin physical card: gilded bevel, dark core, and a lifted contact shadow. */
+.stage dialog:not(.location-preview) {
+  transform: perspective(1400px) rotateX(var(--card-rx, 3deg)) rotateY(var(--card-ry, -4deg)) rotateZ(-.35deg);
+  transform-origin: center;
+  border-top-color: #efcf96b0;
+  border-left-color: #e0b677a0;
+  border-right-color: #765033;
+  border-bottom-color: #69402c;
+  box-shadow:
+    1px 1px 0 #d2ac72, 2px 2px 0 #724027,
+    3px 3px 0 #46211b, 4px 4px 0 #623627,
+    5px 5px 0 #271010, 6px 6px 0 #16090b,
+    .5cqw 1cqw 1.1cqw #0008, 1.3cqw 3cqw 5cqw #000b,
+    inset 0 1px 1px #ffe6b56b, inset 1px 0 1px #f2c68d35,
+    inset 0 -2px 3px #080102aa;
+  transition: transform .4s ease-out, box-shadow .4s ease-out;
+}
+.stage dialog::after {
+  inset: 0;
+  border-radius: inherit;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at var(--foil-x, 28%) var(--foil-y, 18%), #fff0cd12, transparent 62%),
+    linear-gradient(125deg, #f8d4a512, transparent 30%, transparent 70%, #08010325);
+  box-shadow: inset 0 1px 1px #fff0ce50, inset 0 -2px 3px #0e020499;
+}
+
+/* Foil ink sits on the surface, with a fine pressed edge rather than a glow. */
+.stage dialog .dialog-title {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  font-weight: 700;
+  letter-spacing: .16cqw;
+  color: #e8c78d;
+  text-shadow: 0 1px 0 #1a0204, 0 -.5px 0 #ffe9bb60;
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .stage dialog .dialog-title,
+  .stage dialog .dialog-top > span,
+  .stage dialog .eyebrow,
+  .stage dialog .exit-mark {
+    background-image: linear-gradient(112deg, #c49b61 0%, #f1d9a5 17%, #fff2cf 25%, #bd914f 37%, #e7c58a 52%, #fff0c4 64%, #c89b59 78%, #edcd98 100%);
+    background-size: 160% 100%;
+    background-position: var(--foil-x, 28%) 50%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 1px 0 #190204) drop-shadow(0 -.5px 0 #ffe9bb38);
+  }
+}
+.stage dialog .dialog-top > span {
+  font-family: 'Baskerville', 'Times New Roman', serif;
+  font-weight: 600;
+  letter-spacing: .26cqw;
+}
+.stage dialog .dialog-top .dialog-star { color: #ddbc82; text-shadow: 0 1px 0 #240508; }
+.stage dialog .dialog-copy {
+  color: #d6bd9b;
+  text-shadow: 0 1px 0 #1c0306, 0 -.4px 0 #edd3a025;
+}
+.stage dialog::before {
+  opacity: .18;
+  filter: grayscale(1) sepia(1) saturate(.65) drop-shadow(1px 1px 0 #160204) drop-shadow(-.5px -.5px 0 #f3d59a50);
+}
+.stage dialog .solid {
+  text-shadow: 0 1px 0 #fff0d06b;
+  box-shadow: inset 0 1px 0 #fff4dba0, inset 0 -1px 0 #816030,
+    0 2px 0 #634222, 0 4px 6px #10020480;
+}
+.stage dialog .solid:active { box-shadow: inset 0 1px 3px #66441c60; }
+.stage dialog .outline { box-shadow: inset 0 1px 2px #14020460, 0 1px 0 #f6d6a020; }
+@media (prefers-reduced-motion: reduce) {
+  .stage dialog:not(.location-preview) { transform: none; }
+}
+.stage.reduce-motion dialog:not(.location-preview) { transform: none; }
+@media (pointer: coarse) {
+  .stage dialog:not(.location-preview) { transform: perspective(1400px) rotateX(2deg) rotateY(-2deg); }
+}

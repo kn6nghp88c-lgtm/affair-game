@@ -1,0 +1,72 @@
+/* Supplied red fabric portrait card becomes the single panel language. */
+#simulation-monitor .sim-dialogue,#simulation-monitor .sim-investigation-overlay,.sim-evidence-viewer .sim-evidence-sheet,#simulation-monitor .sim-finale-panel{isolation:isolate;background:none;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(3px 6px 5px #0009)}
+#simulation-monitor .sim-dialogue::before,#simulation-monitor .sim-investigation-overlay::before,.sim-evidence-viewer .sim-evidence-sheet::before,#simulation-monitor .sim-finale-panel::before{inset:5px -5px -6px 5px;background:#1a1110;transform:rotate(.7deg);clip-path:polygon(1% 2%,24% 0,47% 3%,72% 0,99% 4%,98% 40%,100% 72%,97% 99%,73% 97%,49% 100%,21% 98%,0 100%,1% 56%);filter:none}
+#simulation-monitor .sim-dialogue::after,#simulation-monitor .sim-investigation-overlay::after,.sim-evidence-viewer .sim-evidence-sheet::after,#simulation-monitor .sim-finale-panel::after{inset:0;background:linear-gradient(115deg,#33040b22,transparent 35%,#1e02063d),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(0 4%,15% 1%,33% 3%,54% 0,76% 2%,98% 0,99% 24%,98% 49%,100% 76%,97% 97%,79% 99%,57% 97%,35% 100%,16% 98%,1% 100%,2% 69%,0 43%);filter:drop-shadow(0 2px 1px #1a0208)}
+#simulation-monitor .sim-dialogue-channel,#simulation-monitor .sim-investigation-header{position:relative;padding-top:.35cqw;overflow:visible}
+#simulation-monitor .sim-dialogue-channel::before,#simulation-monitor .sim-investigation-header::before{content:'';position:absolute;left:45%;top:-1.9cqw;width:5cqw;height:1.55cqw;min-height:11px;background:linear-gradient(95deg,#c5b58ca6,#ded0a7be 45%,#c5b58ca6);box-shadow:0 1px 2px #0003;clip-path:polygon(0 4%,98% 0,100% 93%,2% 100%);transform:rotate(-4deg);pointer-events:none}
+#simulation-monitor #sim-dialogue-speaker,#simulation-monitor #sim-investigation-tag{background:none;clip-path:none;transform:none;box-shadow:none;filter:none;color:#f5dfc0;text-shadow:0 1px 2px #29030b;letter-spacing:.12em;padding:.3cqw 0}
+#simulation-monitor #sim-dialogue-speaker{font:600 clamp(19px,1.45cqw,29px) "Songti SC",serif}
+#simulation-monitor #sim-investigation-title{color:#f4e2c8;font:600 clamp(22px,1.75cqw,35px)/1.45 "Songti SC",serif}
+#simulation-monitor #sim-dialogue-text,#simulation-monitor #sim-investigation-prompt,#simulation-monitor #sim-region-status{color:#ead8bc;text-shadow:0 1px 2px #25020a}
+#simulation-monitor #sim-investigation-status,#simulation-monitor #sim-investigation-timer,#simulation-monitor .sim-dialogue-channel em{color:#cbb99c}
+#simulation-monitor .sim-dialogue-channel small{color:#c5b495}
+#simulation-monitor .sim-dialogue-portrait{background:none;padding:0;clip-path:polygon(1% 0,98% 2%,100% 97%,0 100%);transform:rotate(-2deg);box-shadow:none}
+#simulation-monitor .sim-dialogue-portrait::after{background:none;border:0}
+#simulation-monitor .sim-dialogue-portrait img{filter:saturate(.7) contrast(.98)}
+#simulation-monitor #sim-dialogue-continue,#simulation-monitor .sim-investigation-action,#simulation-monitor #sim-region-search:not(:disabled),.sim-evidence-viewer #sim-evidence-download,#simulation-monitor .sim-finale-enter{background:#d6c39c;clip-path:polygon(2% 5%,98% 0,100% 85%,97% 96%,68% 100%,41% 97%,0 100%,1% 45%);border:0;border-radius:0;color:#4c251e;box-shadow:none;filter:drop-shadow(1px 3px 2px #26030a66);text-shadow:none;font-family:"Songti SC",serif;font-weight:600;letter-spacing:.1em}
+#simulation-monitor .sim-evidence-capture{background:#d0bb96;transform:rotate(3deg);padding:.3cqw .3cqw .6cqw;filter:drop-shadow(2px 4px 3px #22040a88)}
+#simulation-monitor .sim-evidence-guide{background:linear-gradient(120deg,#1e030866,#1e030833),url('assets/task-fabric-red-detail.png') center/cover;box-shadow:inset 0 1px 1px #d5a17a33;outline:0}
+#simulation-monitor .sim-evidence-guide strong{color:#ffe9c9}
+#simulation-monitor .sim-evidence-guide small{color:#d9c3a0}
+#simulation-monitor .sim-region-select{background:linear-gradient(120deg,#2b040c33,transparent 40%,#22030755),url('assets/task-fabric-red-detail.png') center/cover;box-shadow:inset 0 2px 1px #f5c19522;filter:drop-shadow(0 3px 2px #0008);padding:1.2cqw 1.3cqw;clip-path:polygon(0 2%,22% 0,43% 2%,64% 0,99% 2%,98% 29%,100% 61%,98% 98%,77% 100%,54% 97%,27% 100%,1% 98%,2% 70%)}
+#simulation-monitor .sim-region-title{background:none;box-shadow:none;filter:none;clip-path:none;transform:none;color:#f1dcbc;font-family:"Songti SC",serif;padding:.4cqw .3cqw .6cqw;letter-spacing:.12em}
+#simulation-monitor .sim-region-canvas{filter:drop-shadow(2px 4px 3px #22030a66)}
+#simulation-monitor #sim-region-cancel{color:#d8c29f}
+#simulation-monitor .sim-region-toolbar{padding-top:.7cqw}
+#simulation-monitor .sim-region-box::after{background:#d6c39c;color:#4c251e}
+#simulation-monitor .sim-investigation-toast{background:linear-gradient(#25030944,#25030944),url('assets/task-fabric-red-detail.png') center/cover;color:#edd7b6;box-shadow:none}
+.sim-evidence-viewer .sim-evidence-sheet h2,#simulation-monitor .sim-finale h2{color:#f2dfc3}
+#simulation-monitor .sim-finale-panel>p{color:#dec9aa}
+#simulation-monitor .sim-finale-panel>small{background:none;color:#c7ae8c;clip-path:none;transform:none;padding:0}
+.sim-evidence-viewer .sim-evidence-sheet::before,#simulation-monitor .sim-finale-panel::before{display:block}
+#simulation-monitor #sim-evidence-gallery button{background:url('assets/task-fabric-red-detail.png') center/cover;color:#e8d4b1;padding:.5cqw}
+#simulation-monitor #sim-evidence-gallery span,#simulation-monitor #sim-evidence-gallery small{color:#e8d4b1}
+#simulation-monitor .sim-finale-grid>*{background:url('assets/task-fabric-red-detail.png') center/cover;box-shadow:2px 4px 6px #20020a66;color:#ead8b8}
+#simulation-monitor .sim-finale-grid strong,#simulation-monitor .sim-finale-grid small{color:#ead8b8}
+/* Direct selection: the still fills the monitor, no enclosing cloth panel. */
+#simulation-monitor .sim-region-select{padding:0;gap:0;background:#050706;clip-path:none;filter:none;border:0;box-shadow:none}
+#simulation-monitor .sim-region-title{display:none}
+#simulation-monitor .sim-region-canvas{position:absolute;inset:0;filter:none;min-height:0;width:100%;height:100%}
+#simulation-monitor #sim-region-image{width:100%;height:100%;object-fit:contain}
+#simulation-monitor .sim-region-toolbar{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:.7cqw 1cqw;background:linear-gradient(transparent,#000a);pointer-events:none}
+#simulation-monitor #sim-region-status{font:400 clamp(11px,.8cqw,16px)/1.5 "Songti SC",serif;color:#f0e4ce;text-shadow:0 1px 3px #000}
+#simulation-monitor #sim-region-cancel{pointer-events:auto;font-size:clamp(12px,.85cqw,17px);text-shadow:0 1px 3px #000}
+#simulation-monitor #sim-region-search{display:none}
+#simulation-monitor .sim-region-box{box-shadow:none;background:#f5e3be08}
+/* Manually opened evidence is just the captured crop, without a confirmation stage. */
+.sim-evidence-viewer .sim-evidence-sheet{background:none;border:0;box-shadow:none;filter:none;padding:0;width:auto;max-width:90vw}
+.sim-evidence-viewer .sim-evidence-sheet::before,.sim-evidence-viewer .sim-evidence-sheet::after,.sim-evidence-viewer .sim-evidence-sheet h2,.sim-evidence-viewer .sim-evidence-images figure:first-child,.sim-evidence-viewer #sim-evidence-download{display:none}
+.sim-evidence-viewer .sim-evidence-images{display:block}
+.sim-evidence-viewer .sim-evidence-images figure{padding:0;transform:none;clip-path:none;background:none;box-shadow:none;border:0}
+.sim-evidence-viewer .sim-evidence-images img{max-height:78vh;max-width:80vw;width:auto;min-width:120px;object-fit:contain;background:none}
+.sim-evidence-viewer .sim-evidence-images figcaption{display:none}
+.sim-evidence-viewer #sim-evidence-viewer-close{top:-34px;right:0;color:#e7ddc9}
+/* Each investigation subject has its own cut red velvet strip. */
+#simulation-monitor .character-list{gap:.75cqw;padding-top:.7cqw}
+#simulation-monitor .character-switch,#simulation-monitor .character-switch.active,#simulation-monitor .character-switch:hover{isolation:isolate;padding:.65cqw .9cqw;min-height:5.5cqw;gap:.9cqw;margin:0;background:none!important;border:0;box-shadow:none;opacity:.78;overflow:visible}
+#simulation-monitor .character-switch::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,#31050b44,transparent 40%,#26040b66),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(1% 4%,23% 0,51% 3%,77% 1%,99% 4%,98% 34%,100% 71%,97% 97%,73% 100%,44% 97%,18% 100%,0 96%,2% 57%);filter:drop-shadow(1px 3px 2px #0008)}
+#simulation-monitor .character-switch:nth-child(2)::before{transform:rotate(.8deg)}
+#simulation-monitor .character-switch:nth-child(3)::before{transform:rotate(-.6deg)}
+#simulation-monitor .character-switch.active,#simulation-monitor .character-switch:hover{opacity:1}
+#simulation-monitor .character-switch img{background:none;width:3cqw;height:3.9cqw;filter:saturate(.75);clip-path:polygon(1% 2%,97% 0,100% 98%,0 100%);transform:rotate(-3deg);border:0}
+#simulation-monitor .character-switch strong{color:#f0dfc5;font:600 clamp(15px,1.25cqw,25px) "Songti SC",serif;letter-spacing:.1em}
+#simulation-monitor .character-switch em{color:#c6ac90;font-size:clamp(10px,.68cqw,14px)}
+#simulation-monitor .character-switch.active::after{right:.7cqw;top:1.3cqw;background:var(--case-accent)}
+/* Remove the redundant clock; velvet arrow centered on the physical dial. */
+#simulation-monitor .sim-clock{display:none}
+#simulation-monitor>.sim-back-icon{display:grid;place-items:center;padding:0;opacity:1;background:none!important;border:0;box-shadow:none}
+#simulation-monitor>.sim-back-icon svg{display:none}
+#simulation-monitor>.sim-back-icon::before{content:'';display:block;width:38%;height:35%;background:linear-gradient(135deg,#f29a7644,transparent 40%,#2c030944),url('assets/task-fabric-red-detail.png') center/cover;clip-path:polygon(42% 0,53% 11%,23% 40%,100% 40%,100% 59%,23% 59%,53% 88%,42% 100%,0 50%);filter:drop-shadow(0 1px 0 #e7aa6c77) drop-shadow(1px 2px 1px #160305);transform:none}
+#simulation-monitor>.sim-back-icon:hover::before{filter:brightness(1.25) drop-shadow(1px 2px 2px #160305)}
+
+#simulation-monitor>.sim-back-icon::before{transform:translate(-16%,18%)}

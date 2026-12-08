@@ -1,0 +1,71 @@
+/* Recessed lettering: a dark upper lip and a fine light-catching lower edge. */
+.stage .menu .card-slot .menu-item .label {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  font-size: 1.25cqw;
+  font-weight: 600;
+  letter-spacing: .18cqw;
+  line-height: 1.4;
+  color: #493a24;
+  text-shadow: 0 -.7px .45px #24170880, 0 .8px .25px #fff4d894;
+  -webkit-font-smoothing: antialiased;
+}
+.stage.night .menu .card-slot .menu-item .label { color: #36253f; text-shadow: 0 -.7px .5px #160d2280, 0 .8px .25px #f7eaff8f; }
+.stage.orange .menu .card-slot .menu-item .label { color: #503019; text-shadow: 0 -.7px .5px #3417068a, 0 .8px .25px #fff0ce94; }
+.stage .menu .card-slot .menu-item .label small {
+  margin-top: .12cqw;
+  font-family: 'Baskerville', 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: clamp(8px, .65cqw, 15px);
+  letter-spacing: .12cqw;
+  color: inherit;
+  text-shadow: 0 -.5px .3px #20160d55, 0 .7px .2px #fff5dc85;
+}
+.stage .menu .card-slot .menu-item .number {
+  font-family: 'Baskerville', 'Times New Roman', serif;
+  text-shadow: 0 -.6px .3px #19110866, 0 .7px .2px #fff4d485;
+}
+.stage .menu .card-slot .menu-item:disabled .label {
+  color: #c3c5a5;
+  text-shadow: 0 -1px .5px #0e160ecc, 0 .6px .2px #ffffff25;
+}
+/* The room-card dialog uses antique gold pressed into its velvet surface. */
+.stage dialog:not(.location-preview) .dialog-title {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  font-weight: 600;
+  letter-spacing: .2cqw;
+  color: #cba56e;
+  text-shadow: 0 -1px 1px #100104, 0 1px .3px #ffe9b76b;
+}
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .stage dialog:not(.location-preview) .dialog-title,
+  .stage dialog:not(.location-preview) .dialog-top > span,
+  .stage dialog:not(.location-preview) .eyebrow,
+  .stage dialog:not(.location-preview) .exit-mark {
+    background-image: linear-gradient(176deg, #80603c 0%, #b28c56 23%, #e0bd85 42%, #ab7c44 52%, #c8a369 72%, #e5c995 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 -1px .65px #110104dd) drop-shadow(0 .8px .25px #ffe9b765);
+  }
+}
+.stage dialog:not(.location-preview) .solid,
+.stage dialog:not(.location-preview) .outline {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+  font-weight: 600;
+  letter-spacing: .12cqw;
+  text-shadow: 0 -.7px .35px #2d160b80, 0 .8px .25px #fff0c768;
+}
+@media(max-aspect-ratio:1/1) {
+  .stage .menu .card-slot .menu-item .label { font-size: 4.3cqw; letter-spacing: .45cqw; }
+  .stage .menu .card-slot .menu-item .label small { font-size: 1.85cqw; letter-spacing: .25cqw; margin-top: .3cqw; }
+}
+/* Keep the engraved bilingual labels within the original card height. */
+.stage .menu .card-slot .menu-item .label{flex:1;min-width:0;white-space:nowrap;line-height:1.25;}
+.stage .menu .card-slot .menu-item .label small{font-size:clamp(7px,.6cqw,13px);letter-spacing:.055cqw;line-height:1.15;margin-top:.05cqw;}
+@media(max-aspect-ratio:1/1){.stage .menu .card-slot .menu-item .label small{font-size:1.7cqw;letter-spacing:.12cqw;margin-top:.4cqw;}}
+/* Lighter antique foil remains legible on the deeper jewel-toned cards. */
+.stage .menu .card-slot:nth-child(5) .menu-item .label,
+.stage:not(.night):not(.orange) .menu .card-slot:nth-child(3) .menu-item .label {
+ color:#eed7b0;text-shadow:0 -1px .6px #240b25b3,0 .65px .2px #fff3d555;
+}

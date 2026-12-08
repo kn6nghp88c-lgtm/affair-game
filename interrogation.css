@@ -1,0 +1,18 @@
+.interrogation-film[hidden],.interrogation-state[hidden],#interrogation-resume[hidden]{display:none}
+.interrogation-film{position:fixed;inset:0;z-index:600;background:#030303;color:#e7dfd0;outline:0;opacity:1;transition:opacity .8s ease}
+#interrogation-video{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;opacity:0;transition:opacity .65s ease}
+.interrogation-film.is-ready #interrogation-video{opacity:1}
+.interrogation-hud{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;gap:15px;padding:22px 30px;background:linear-gradient(#0009,transparent);font:12px/1.5 sans-serif;letter-spacing:.1em;pointer-events:none;opacity:.8;transition:opacity .45s}
+.interrogation-hud small{font-size:11px;color:#bcb4a5}
+.interrogation-film.is-ready .interrogation-hud{animation:interrogationHud 4s forwards}
+.interrogation-state{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:#0008;font:14px/1.6 sans-serif}
+#interrogation-resume{padding:12px 28px;color:#ede1c7;border:1px solid #9a845f;background:#201c16;border-radius:4px;cursor:pointer;font:inherit}
+.interrogation-progress{position:absolute;bottom:0;left:0;right:0;height:2px;background:#302a20;pointer-events:none}
+.interrogation-progress i{display:block;height:100%;width:0;background:#aa9369;transition:width .2s linear}
+.interrogation-film:after{content:"";position:absolute;inset:0;background:#030303;opacity:0;pointer-events:none;transition:opacity .45s ease}
+.interrogation-film.is-ending:after{opacity:1}
+.interrogation-film.is-revealing{opacity:0;pointer-events:none}
+body.interrogation-active #preview-nav{visibility:hidden;pointer-events:none}
+@keyframes interrogationHud{0%,65%{opacity:.8}100%{opacity:0}}
+@media(max-width:700px){.interrogation-hud{padding:15px;font-size:10px}.interrogation-hud small{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.interrogation-film,#interrogation-video,.interrogation-film:after{transition-duration:.15s}}

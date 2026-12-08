@@ -1,0 +1,51 @@
+.preview-nav{
+  position:fixed;
+  top:50%;
+  right:18px;
+  z-index:180;
+  transform:translateY(-50%);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+}
+.preview-nav-toggle{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  border:1px solid #b39a63;
+  border-radius:20px;
+  padding:9px 12px;
+  background:#1f2623eF;
+  color:#efe9d6;
+  cursor:pointer;
+  box-shadow:0 6px 18px #0003;
+  font-size:12px;
+}
+.preview-nav-toggle:hover,.preview-nav-toggle[aria-expanded="true"]{background:#ad9157;color:#fffdf3}
+.preview-nav-toggle span{font-size:15px;line-height:1}
+.preview-nav-panel{
+  width:218px;
+  margin-top:8px;
+  padding:9px;
+  border:1px solid #b39a63;
+  border-radius:10px;
+  background:#1f2623f5;
+  box-shadow:0 14px 34px #0005;
+}
+.preview-nav-panel[hidden]{display:none}
+.preview-nav-heading{display:grid;grid-template-columns:1fr auto;gap:3px 8px;align-items:center;padding:4px 6px 9px;border-bottom:1px solid #8d774a66;color:#efe9d6}
+.preview-nav-heading span{font-size:13px;font-weight:700}
+.preview-nav-heading small{color:#ad9157;font:9px monospace;letter-spacing:.12em}
+.preview-nav-heading button{grid-row:1 / span 2;grid-column:2;border:0;background:transparent;color:#b9bdac;font-size:18px;line-height:1;cursor:pointer}
+.preview-nav-heading button:hover{color:#fff}
+.preview-nav-panel>[data-preview-target]{display:grid;grid-template-columns:25px 1fr;align-items:center;gap:8px;width:100%;margin-top:5px;border:1px solid transparent;border-radius:6px;padding:8px 7px;background:transparent;color:#e5e3d8;text-align:left;cursor:pointer}
+.preview-nav-panel>[data-preview-target]:hover{border-color:#ad9157;background:#ad91571f}
+.preview-nav-panel>[data-preview-target]>b{color:#ad9157;font:10px monospace}
+.preview-nav-panel>[data-preview-target]>span{display:grid;gap:2px;font-size:12px}
+.preview-nav-panel>[data-preview-target] small{color:#9da69d;font:9px monospace;letter-spacing:.08em}
+@media(max-width:700px){
+  .preview-nav{top:auto;right:12px;bottom:14px;transform:none}
+  .preview-nav-panel{position:absolute;right:0;bottom:44px;margin:0;width:min(218px,calc(100vw - 24px))}
+  .preview-nav-toggle b{display:none}
+}
+
+/* The preview navigator must never sit above the loading transition. */
+.stage:has(#loading-gate:not([hidden])) #preview-nav{display:none}

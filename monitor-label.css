@@ -1,0 +1,10 @@
+/* Match the other dark labels without a pale deboss highlight. */
+.stage .menu .card-slot .menu-item[data-action="monitor"] .label,
+.stage .menu .card-slot .menu-item[data-action="monitor"] .label small {
+  color:#182016 !important;
+  -webkit-text-fill-color:#182016 !important;
+  background:none !important;
+  filter:none !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}

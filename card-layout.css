@@ -1,0 +1,27 @@
+/* Three fixed destinations; every card travels continuously between them. */
+.figure-strip .figure-card {
+  width: 11.2cqw;
+  right: auto;
+  left: var(--slot-x);
+  top: var(--slot-y);
+  transform: rotate(var(--slot-angle));
+}
+.figure-card[data-slot="top"] { --slot-x: 19.4cqw; --slot-y: 3.4cqw; --slot-angle: 2deg; z-index: 5; }
+.figure-card[data-slot="left"] { --slot-x: 5.8cqw; --slot-y: 19cqw; --slot-angle: -6deg; z-index: 3; }
+.figure-card[data-slot="right"] { --slot-x: 33cqw; --slot-y: 19.6cqw; --slot-angle: 6deg; z-index: 4; }
+.figure-strip .figure-card img { height: 11.2cqw; }
+.cards-ready .figure-card {
+  transition: left 1.65s cubic-bezier(.22,.65,.25,1), top 1.65s cubic-bezier(.22,.65,.25,1),
+    transform 1.65s cubic-bezier(.22,.65,.25,1), filter .25s, box-shadow .25s;
+}
+.figure-strip .figure-card:hover, .figure-strip .figure-card:focus-visible {
+  transform: rotate(var(--slot-angle)) translateY(-.45cqw) scale(1.04);
+  z-index: 7;
+}
+@media(max-aspect-ratio:1/1) {
+  .figure-strip .figure-card { width: 22.4cqw; }
+  .figure-strip .figure-card img { height: 23.5cqw; }
+  .figure-card[data-slot="top"] { --slot-x: 33.8cqw; --slot-y: 9.5cqw; }
+  .figure-card[data-slot="left"] { --slot-x: 10.2cqw; --slot-y: 40.5cqw; }
+  .figure-card[data-slot="right"] { --slot-x: 58.4cqw; --slot-y: 41.5cqw; }
+}

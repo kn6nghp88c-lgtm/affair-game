@@ -1,0 +1,84 @@
+/* Burgundy velvet and the curved gilt rules from the supplied room-card reference. */
+.stage dialog {
+  width: 48cqw;
+  min-height: 26cqw;
+  border: 1px solid #c9a16a85;
+  border-radius: 1.4cqw;
+  background: linear-gradient(110deg,#20030510,#16020336), url('assets/velvet-room-card.jpg') center / 100% 100% no-repeat, #300b0c;
+  color: #f3e7d2;
+  box-shadow: 0 2cqw 6cqw #000a, 0 .35cqw .8cqw #0007, inset 0 0 0 1px #e2be7b25;
+  overflow: auto;
+  scrollbar-color: #9e7952 #2c0b0b;
+}
+.stage dialog::backdrop { background: #090608c9; backdrop-filter: blur(7px); }
+.stage dialog::before {
+  right: 3.6cqw; top: 6cqw; width: 10cqw; height: 15cqw;
+  opacity: .12; filter: grayscale(1) sepia(1) saturate(.7);
+  mix-blend-mode: screen;
+}
+.stage dialog::after {
+  inset: .4cqw; border: 0; border-radius: 1cqw; clip-path: none;
+  box-shadow: inset 0 1px 0 #f3d6a320, inset 0 -1px 0 #0d030499;
+}
+.stage dialog .dialog-top {
+  padding: 3.1cqw 3.6cqw .4cqw;
+  border: 0; color: #d8bd89;
+  font-size: clamp(9px,.65cqw,14px); letter-spacing: .23cqw;
+}
+.stage dialog .dialog-star { color: #e9c887; }
+.stage dialog .close {
+  color: #e8d3aa; font-size: 1.5cqw; width: 1.9cqw; height: 1.9cqw;
+  display: grid; place-items: center; border: 1px solid #d5b98055;
+  border-radius: 50%; padding: 0; background: #21050755;
+  transition: color .2s, background .2s;
+}
+.stage dialog .close:hover { background: #e7d0a7; color: #3b1012; }
+.stage dialog #dialog-content { padding: 1.3cqw 3.6cqw 3.8cqw; }
+.stage dialog .eyebrow {
+  color: #d3b783; font-size: clamp(9px,.62cqw,13px); letter-spacing: .24cqw; margin-bottom: 1.2cqw;
+}
+.stage dialog .dialog-title {
+  color: #f6e8cf; font-size: clamp(22px,2.45cqw,42px); font-weight: 500;
+  letter-spacing: .14cqw; text-shadow: 0 1px 2px #170204;
+}
+.stage dialog .dialog-copy { color: #ddc9ae; font-size: clamp(11px,.88cqw,18px); line-height: 2; }
+.stage dialog .dialog-key {
+  width: 5.5cqw; margin: .1cqw .6cqw 0 0;
+  filter: grayscale(1) sepia(1) saturate(.8) drop-shadow(0 .3cqw .2cqw #0008);
+}
+.stage dialog .dialog-actions { margin-top: 2cqw; gap: 1cqw; }
+.stage dialog .solid, .stage dialog .outline {
+  padding: .9cqw 1.5cqw; border-radius: .25cqw;
+  font-size: clamp(10.5px,.8cqw,16px); letter-spacing: .12cqw;
+  transition: background .25s, color .25s, box-shadow .25s;
+}
+.stage dialog .solid {
+  background: linear-gradient(115deg,#ecdbb5,#c5a068 75%,#e0c59a);
+  color: #3a1312; border-color: #e5c896;
+  box-shadow: inset 0 1px 0 #fff7df80, 0 .2cqw .45cqw #16030580;
+}
+.stage dialog .solid:hover { background: #f5e5c8; color: #2a0809; box-shadow: 0 0 1cqw #e1ba6930; }
+.stage dialog .outline { background: #2b080c70; color: #ead7b6; border-color: #baa07880; box-shadow: none; }
+.stage dialog .outline:hover { background: #6c303260; color: #fff0d6; border-color: #dfc39a; }
+.stage dialog button:focus-visible, .stage dialog input:focus-visible { outline-color: #edd1a0; }
+.stage dialog .setting { border-color: #c5a47245; }
+.stage dialog .setting input { accent-color: #cfad76; }
+.stage dialog .setting-value { color: #e9d3ab; }
+.stage dialog .exit-mark { color: #d9ba84; }
+.stage dialog .archive-card { border-color: #b89b6c60; background: #2c070b55; color: #ead8b8; }
+.stage dialog .figure-dialog > img { background: #230a0c70; border-color: #bf9c6745; }
+.stage dialog.location-preview { width: 68cqw; }
+@media(max-aspect-ratio:1/1) {
+  .stage dialog { width: 88cqw; min-height: 52cqw; border-radius: 3cqw; }
+  .stage dialog::before { right: 6cqw; top: 17cqw; width: 24cqw; height: 38cqw; }
+  .stage dialog .dialog-top { padding: 5cqw 7cqw 2cqw; font-size: 2cqw; }
+  .stage dialog .close { width: 6cqw; height: 6cqw; font-size: 5cqw; }
+  .stage dialog #dialog-content { padding: 4cqw 7cqw 9cqw; }
+  .stage dialog .eyebrow { font-size: 2.2cqw; margin-bottom: 4cqw; }
+  .stage dialog .dialog-title { font-size: 6.5cqw; letter-spacing: .25cqw; }
+  .stage dialog .dialog-copy { font-size: 3.2cqw; }
+  .stage dialog .dialog-key { width: 14cqw; }
+  .stage dialog .dialog-actions { gap: 2cqw; margin-top: 5cqw; }
+  .stage dialog .solid, .stage dialog .outline { font-size: 3cqw; padding: 3cqw 4cqw; border-radius: .7cqw; }
+  .stage dialog.location-preview { width: 90cqw; }
+}

@@ -1,0 +1,82 @@
+/* Blind deboss: the letter faces retain the card material, without metallic foil. */
+.stage dialog:not(.location-preview) .dialog-title,
+.stage dialog:not(.location-preview) .dialog-top > span,
+.stage dialog:not(.location-preview) .eyebrow,
+.stage dialog:not(.location-preview) .exit-mark {
+  background: none;
+  background-clip: border-box;
+  -webkit-background-clip: border-box;
+  color: #b3897e;
+  -webkit-text-fill-color: currentColor;
+  filter: none;
+  text-shadow: 0 -1.2px .85px #0d0103, -.6px -.4px .5px #140204,
+    0 1px .35px #eac3a750;
+}
+.stage dialog:not(.location-preview) .dialog-title {
+  color: #a7766b;
+  font-weight: 600;
+  letter-spacing: .18cqw;
+  text-shadow: 0 -1.3px .85px #100103, -.6px -.4px .5px #170306,
+    0 1px .35px #f0c1a361;
+}
+.stage dialog:not(.location-preview) .dialog-top .dialog-star {
+  color: #a7766b; text-shadow: 0 -1px .6px #140204, 0 .7px .3px #deb49b45;
+}
+.stage dialog:not(.location-preview) .solid,
+.stage dialog:not(.location-preview) .outline {
+  text-shadow: 0 -1px .6px #1e0909a6, 0 .8px .25px #eed5b95c;
+}
+.stage .menu .card-slot .menu-item .label,
+.stage.night .menu .card-slot .menu-item .label,
+.stage.orange .menu .card-slot .menu-item .label {
+  background: none;
+  color: color-mix(in srgb, var(--card-color) 25%, #201b1a 75%);
+  filter: none;
+  text-shadow: 0 -.8px .5px #14101099, 0 .85px .3px #fff5e477;
+}
+.stage .menu .card-slot:nth-child(3) .menu-item .label,
+.stage .menu .card-slot:nth-child(5) .menu-item .label {
+  color: color-mix(in srgb, var(--card-color) 45%, #f0e5da 55%);
+  text-shadow: 0 -1px .6px #150b19cc, 0 .75px .3px #f6dfcd40;
+}
+.stage .menu .card-slot .menu-item:disabled .label {
+  color: #9da593;
+  text-shadow: 0 -1px .6px #101710, 0 .7px .3px #e2ead333;
+}
+.stage .menu .card-slot .menu-item .label small {
+  color: inherit; text-shadow: inherit;
+}
+/* Readable dark deboss for archive, checkout and unavailable continuation. */
+.stage .menu .card-slot:nth-child(3) .menu-item,
+.stage .menu .card-slot:nth-child(5) .menu-item {
+  background: linear-gradient(108deg,
+    color-mix(in srgb,var(--card-color) 50%,#f3e9df 50%),
+    color-mix(in srgb,var(--card-color) 62%,#f3e9df 38%));
+  color:#261d23;
+}
+.stage .menu .card-slot:nth-child(2) .menu-item:disabled {
+  background:linear-gradient(108deg,
+    color-mix(in srgb,var(--card-color) 25%,#d1cdc1 75%),
+    color-mix(in srgb,var(--card-color) 30%,#d1cdc1 70%));
+  color:#242421;
+  opacity:1;
+  filter:none;
+}
+.stage .menu .card-slot:nth-child(2) .menu-item .label,
+.stage .menu .card-slot:nth-child(3) .menu-item .label,
+.stage .menu .card-slot:nth-child(5) .menu-item .label {
+  color:#261d23;
+  -webkit-text-fill-color:currentColor;
+  opacity:1;
+  text-shadow:0 -.55px .3px #100c1033,0 .75px .25px #fff6e98c;
+}
+.stage .menu .card-slot:nth-child(2) .menu-item .number,
+.stage .menu .card-slot:nth-child(3) .menu-item .number,
+.stage .menu .card-slot:nth-child(5) .menu-item .number,
+.stage .menu .card-slot:nth-child(3) .menu-item .arrow,
+.stage .menu .card-slot:nth-child(5) .menu-item .arrow,
+.stage .menu .card-slot:nth-child(2) .menu-item .lock {
+  color:#30262c;
+  opacity:.8;
+  text-shadow:0 .6px .25px #fff3e67d;
+}

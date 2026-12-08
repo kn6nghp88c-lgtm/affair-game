@@ -1,0 +1,69 @@
+/* Motion belongs to the feed; the reading surface and its palette stay steady. */
+#player-game .feed-screen :is(button,.search-input,.gossip-post){
+  transition:background-color .22s ease,border-color .22s ease,color .22s ease,box-shadow .25s ease,transform .25s ease;
+}
+#player-game .feed-screen .hot-search>strong::before{
+  content:"";display:inline-block;width:5px;height:5px;margin-right:7px;
+  border-radius:50%;background:#db7652;vertical-align:middle;
+  animation:feed-signal 1.8s ease-in-out infinite;
+}
+#player-game .feed-screen .hot-label:is(.boom,.hot,.new){
+  display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+  width:20px;height:22px;margin-right:5px;vertical-align:middle;
+  background:transparent;border:0;border-radius:0;line-height:1;
+}
+#player-game .feed-screen .hot-label.boom{color:#e18b59}
+#player-game .feed-screen .hot-label.hot{color:#c58f60}
+#player-game .feed-screen .hot-label.new{color:#c1ba94}
+#player-game .feed-screen .hot-label svg{display:block;width:20px;height:22px;overflow:visible}
+#player-game .feed-screen .hot-label:is(.boom,.hot) svg{
+  transform-origin:50% 88%;animation:feed-flame 2.3s ease-in-out infinite;
+}
+#player-game .feed-screen .hot-label.hot svg{animation-duration:2.9s;animation-delay:-1.1s}
+#player-game .feed-screen .hot-marquee button:last-child .hot-label svg{animation-delay:-1.8s}
+#player-game .feed-screen .hot-label .flame-core{fill:#f0c494;animation:feed-flame-core 2s ease-in-out infinite alternate}
+#player-game .feed-screen .hot-label.new svg{animation:feed-star 3.4s ease-in-out infinite;transform-origin:center}
+#player-game .feed-screen .hot-label .hot-icon-label{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+#player-game .feed-screen :is(.channel,.trending-list button,.hot-list button,.npc-row):hover{transform:translateX(3px)}
+#player-game .feed-screen :is(.browser-search button,#focus-search,.game-button):active{transform:translateY(1px) scale(.985)}
+#player-game .feed-screen .gossip-post.feed-arrive{
+  animation:feed-arrive .52s cubic-bezier(.2,.7,.25,1) both;
+  animation-delay:var(--feed-arrive-delay,0ms);
+}
+#player-game .feed-screen .gossip-post:not(.viewed) .post-foot b::after{
+  content:" ›";display:inline-block;margin-left:5px;
+  animation:feed-nudge 6s ease-in-out 3;
+}
+#player-game .feed-screen #next-story:not(:disabled){position:relative;overflow:hidden;isolation:isolate}
+#player-game .feed-screen #next-story:not(:disabled)::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(105deg,transparent 30%,#f3e6cc30 50%,transparent 70%);
+  transform:translateX(-110%);animation:feed-invitation 7s ease-in-out infinite;
+}
+#player-game:has(.feed-screen.active) .post-detail:not([hidden]) .post-detail-card{
+  animation:feed-detail .28s ease-out;
+}
+#player-game:has(.feed-screen.active) .social-icon.feed-tap{animation:feed-tap .36s ease-out}
+#player-game:has(.feed-screen.active) .read-progress.feed-progress{animation:feed-progress .6s ease-out}
+@keyframes feed-signal{0%,100%{opacity:.25;box-shadow:0 0 0 0 #db765200}50%{opacity:1;box-shadow:0 0 7px 2px #db765238}}
+@keyframes feed-flame{0%,100%{transform:rotate(-3deg) scale(.96,1)}35%{transform:rotate(3deg) scale(1.04,1.1)}70%{transform:rotate(-1deg) scale(1.02,.96)}}
+@keyframes feed-flame-core{from{opacity:.55}to{opacity:1}}
+@keyframes feed-star{0%,100%{opacity:.55;transform:scale(.87) rotate(-7deg)}50%{opacity:1;transform:scale(1.1) rotate(7deg)}}
+@keyframes feed-arrive{from{opacity:.5;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes feed-nudge{0%,72%,100%{translate:0 0}80%,90%{translate:3px 0}85%,95%{translate:0 0}}
+@keyframes feed-invitation{0%,70%{transform:translateX(-110%)}88%,100%{transform:translateX(110%)}}
+@keyframes feed-detail{from{opacity:.7;translate:0 9px}to{opacity:1;translate:0 0}}
+@keyframes feed-tap{0%,100%{scale:1}45%{scale:1.32}75%{scale:.96}}
+@keyframes feed-progress{0%,100%{color:#bda48f}40%{color:#ebd3b1}}
+/* Both the OS preference and the existing game setting stop every added effect. */
+.stage.reduce-motion #player-game *,.stage.reduce-motion #player-game *::before,.stage.reduce-motion #player-game *::after{
+  animation:none!important;transition:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+  #player-game *,#player-game *::before,#player-game *::after{animation:none!important;transition:none!important}
+}
+@media(hover:none){
+  #player-game .feed-screen :is(.channel,.trending-list button,.hot-list button,.npc-row):hover{transform:none}
+}

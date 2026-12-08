@@ -1,0 +1,109 @@
+/* Slow ambient motion. Individual transforms preserve each paper's original angle
+   and the existing transform-based hover and focus interactions. */
+.scene .collage-base {
+  animation: collage-drift 20s ease-in-out infinite alternate;
+}
+@keyframes collage-drift {
+  from { transform: scale(1.035) translate(-.55%, -.3%); }
+  to { transform: scale(1.035) translate(.55%, .3%); }
+}
+
+.location-photo, .figure-card {
+  --float-x: 3px;
+  --float-y: -5.5px;
+  --float-angle: .7deg;
+  transform-origin: 50% 8%;
+  animation: paper-breathe 7s ease-in-out infinite;
+}
+.location-photo:nth-of-type(3n) {
+  --float-x: -3px;
+  --float-angle: -.75deg;
+  animation-duration: 9s;
+  animation-delay: -4s;
+}
+.location-photo:nth-of-type(3n + 1) {
+  animation-duration: 10s;
+  animation-delay: -7s;
+}
+.location-photo:nth-of-type(3n + 2) { animation-delay: -2s; }
+.figure-card { --float-y: -4.5px; --float-angle: -.45deg; animation-duration: 10s; }
+.card-marco { animation-delay: -4s; }
+.card-manman { animation-delay: -8s; --float-angle: .45deg; }
+@keyframes paper-breathe {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  50% { translate: var(--float-x) var(--float-y); rotate: var(--float-angle); }
+}
+.location-photo:hover, .location-photo:focus-visible,
+.figure-card:hover, .figure-card:focus-visible { animation-play-state: paused; }
+
+.evidence-props img { transform-origin: 50% 15%; animation: prop-sway 10s ease-in-out infinite; }
+.evidence-props .heel-cutout { animation-duration: 13s; animation-delay: -6s; }
+@keyframes prop-sway {
+  0%, 100% { rotate: -1.1deg; translate: 0 0; }
+  50% { rotate: 1.1deg; translate: 0 -4px; }
+}
+
+/* A faint, broad sweep instead of flickering the whole screen. */
+.scanlines { overflow: hidden; }
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: -14% 0 auto;
+  height: 12%;
+  background: linear-gradient(transparent, #d9efad20 50%, transparent);
+  animation: signal-sweep 12s linear infinite;
+}
+@keyframes signal-sweep {
+  from { transform: translateY(0); }
+  to { transform: translateY(960%); }
+}
+.tracking-frame > i { animation: recording-breathe 3.8s ease-in-out infinite; }
+@keyframes recording-breathe { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+.thread-pins { animation: pins-breathe 7s ease-in-out infinite; }
+@keyframes pins-breathe { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
+/* The title moves independently from its low-opacity collage backing. */
+.title-block h1 {
+  transform-origin: 45% 55%;
+  animation: title-float 7s ease-in-out infinite;
+}
+@keyframes title-float {
+  0%, 100% { translate: 0 0; rotate: -.15deg; scale: 1; }
+  50% { translate: 1.5px -4.5px; rotate: .2deg; scale: 1.008; }
+}
+.title-collage { animation: title-echo 11s ease-in-out infinite; }
+@keyframes title-echo {
+  0%, 100% { translate: -2px 1px; rotate: -.25deg; }
+  50% { translate: 3px -3px; rotate: .3deg; }
+}
+.crt-logo { animation: logo-breathe 7s ease-in-out infinite; }
+@keyframes logo-breathe { 0%, 100% { opacity: .88; } 50% { opacity: 1; } }
+/* Occasional narrow signal slices, confined to the title artwork. */
+.title-block h1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("assets/logo-crt.svg") left top / auto 100% no-repeat;
+  clip-path: polygon(0 28%,100% 28%,100% 32%,0 32%,0 57%,100% 57%,100% 60%,0 60%);
+  opacity: 0;
+  animation: title-signal 9s linear infinite;
+}
+@keyframes title-signal {
+  0%, 89%, 97%, 100% { opacity: 0; translate: 0 0; }
+  90%, 92% { opacity: .55; translate: 3px 0; }
+  94%, 95% { opacity: .3; translate: -2px 0; }
+}
+
+/* Pause ambient work behind overlays and in background tabs. */
+.stage.motion-paused *, .stage.motion-paused *::before, .stage.motion-paused *::after,
+.stage:has(dialog[open]) *, .stage:has(dialog[open]) *::after,
+.stage:has(#prologue:not([hidden])) *, .stage:has(#prologue:not([hidden])) *::after {
+  animation-play-state: paused !important;
+}
+.stage.reduce-motion *, .stage.reduce-motion *::before, .stage.reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,21 @@
+#monitor-transition{position:fixed;inset:0;z-index:950;display:grid;place-items:center;background:#050303;overflow:hidden;opacity:1;transition:opacity .72s cubic-bezier(.22,1,.36,1);isolation:isolate}
+#monitor-transition[hidden]{display:none}
+#monitor-transition.monitor-transition-exit{opacity:0;pointer-events:none}
+#monitor-transition-video{display:block;width:100%;height:100%;object-fit:cover;background:#050303;pointer-events:none;filter:saturate(.92) contrast(1.08)}
+.monitor-transition-vignette{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 42%,#000b 100%),linear-gradient(0deg,#0008,transparent 18%,transparent 82%,#0009)}
+.monitor-transition-hud{display:none}
+.monitor-transition-caption{--link-light:#ffe9c3;--link-glow:#d59656;position:absolute;z-index:2;left:50%;top:50%;width:min(540px,86vw);transform:translate(-50%,-50%);display:grid;justify-items:center;gap:19px;padding:32px 20px;color:var(--link-light);pointer-events:none;text-align:center;isolation:isolate}
+/* A local shadow keeps lettering readable while the Blender camera moves. */
+.monitor-transition-caption::before{content:'';position:absolute;z-index:-1;inset:-60px -70px;background:radial-gradient(ellipse,#100904d9 0%,#10090499 32%,#10090400 72%);pointer-events:none}
+.monitor-transition-caption small{display:flex;align-items:center;gap:13px;color:#e5c49c;font:10px/1.5 'Baskerville',Georgia,serif;letter-spacing:.23em;text-shadow:0 0 8px #dfae6380}
+.monitor-transition-caption small::before,.monitor-transition-caption small::after{content:'';width:31px;height:1px;background:linear-gradient(90deg,transparent,#dcac6eaa)}
+.monitor-transition-caption small::after{transform:rotate(180deg)}
+.monitor-transition-caption strong{display:block;margin:0;padding-left:.16em;font:600 clamp(28px,3.8vw,58px)/1.35 'Songti SC','STSong','Noto Serif SC',serif;letter-spacing:.16em;color:#fff0d4;text-shadow:0 1px 1px #2b1006,0 0 8px #ffc78099,0 0 24px #d38c4c80,0 0 48px #be682b40}
+.monitor-link-progress{position:relative;width:min(340px,68vw);height:5px;margin-top:3px;background:#e9c99a24;box-shadow:0 0 0 1px #160a0666;isolation:isolate}
+.monitor-link-progress::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 9px,#100904b3 9px 11px);pointer-events:none}
+.monitor-link-progress span{display:block;position:relative;width:0;height:100%;background:linear-gradient(90deg,#9c734c,#e6b980 70%,#fff2d7);box-shadow:0 0 8px #edb76c80,0 0 20px #e4a45c33;will-change:width}
+.monitor-link-progress span::after{content:'';position:absolute;right:0;top:-1px;width:2px;height:7px;background:#fff5dc;box-shadow:0 0 8px #ffe7ad}
+.monitor-link-meta{width:min(340px,68vw);display:flex;align-items:center;justify-content:space-between;margin-top:-10px;color:#ddc4a5;font:10px/1.5 'PingFang SC',sans-serif;letter-spacing:.13em;text-shadow:0 1px 5px #000}
+.monitor-link-meta output{font:12px/1.5 'Courier New',monospace;font-variant-numeric:tabular-nums;color:#ffebca;letter-spacing:.1em}
+@media(max-width:700px){.monitor-transition-caption{gap:16px;padding:24px 10px}.monitor-transition-caption small{font-size:8px;letter-spacing:.15em}.monitor-transition-caption small::before,.monitor-transition-caption small::after{width:19px}.monitor-link-meta{font-size:9px}.monitor-transition-caption::before{inset:-50px -25px}}
+@media(prefers-reduced-motion:reduce){#monitor-transition{transition-duration:.15s}}
